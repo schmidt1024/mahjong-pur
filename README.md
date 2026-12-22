@@ -1,7 +1,15 @@
+<img src="fastlane/metadata/android/en-US/images/icon.png" width="96" alt="Mahjong Pur icon">
+
 # Mahjong Pur
 
 Mahjong solitaire for Android with a four-slot tray and large, hard, always solvable puzzles.
 No ads, no tracking, no internet permission.
+
+<p>
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" width="240" alt="A game in progress">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.png" width="240" alt="Start screen with levels and daily puzzle">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/3.png" width="240" alt="Statistics with streak and wins per day">
+</p>
 
 ## Rules
 
