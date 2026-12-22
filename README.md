@@ -11,6 +11,19 @@ No ads, no tracking, no internet permission.
   <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/3.png" width="240" alt="Statistics with streak and wins per day">
 </p>
 
+## Install
+
+Needs Android 8.0 or later.
+
+- **APK:** download it from the [latest release](https://github.com/schmidt1024/mahjong-pur/releases/latest) and open it on
+  the phone. The app has no internet permission, so it cannot tell you about new versions.
+- **With updates:** add `https://github.com/schmidt1024/mahjong-pur` in [Obtainium](https://github.com/ImranR98/Obtainium),
+  which fetches new releases from GitHub.
+
+All releases are signed with the same key. SHA-256 of the certificate:
+
+    def00ff7fce228ce7f835e6c5e58ddf6af1dfb2301c473c74082821d3a15eeea
+
 ## Rules
 
 A tile is free if nothing lies on it and its left or right side is open. Free tiles go to the tray, pairs
