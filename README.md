@@ -15,10 +15,22 @@ No ads, no tracking, no internet permission.
 
 Needs Android 8.0 or later.
 
-- **APK:** download it from the [latest release](https://github.com/schmidt1024/mahjong-pur/releases/latest) and open it on
-  the phone. The app has no internet permission, so it cannot tell you about new versions.
-- **With updates:** add `https://github.com/schmidt1024/mahjong-pur` in [Obtainium](https://github.com/ImranR98/Obtainium),
-  which fetches new releases from GitHub.
+### With updates: Obtainium
+
+[Obtainium](https://github.com/ImranR98/Obtainium) installs apps straight from their GitHub releases and tells you about
+new versions.
+
+1. Install Obtainium, open it and tap **Add**.
+2. Paste `https://github.com/schmidt1024/mahjong-pur` into **App source URL** and tap **+**.
+3. Tap **Install**. The first time, Android asks you to allow installs from Obtainium; if you end up back in the list
+   afterwards, open the entry and tap **Install** again.
+
+### Just the APK
+
+Download it from the [latest release](https://github.com/schmidt1024/mahjong-pur/releases/latest) and open it on the
+phone. The app has no internet permission, so it cannot tell you about new versions.
+
+### Signature
 
 All releases are signed with the same key. SHA-256 of the certificate:
 
