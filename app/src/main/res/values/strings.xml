@@ -12,7 +12,8 @@
     <string name="tier_expert">Expert</string>
     <string name="tier_master">Master</string>
     <string name="tier_tiles">%1$d tiles, %2$d layers</string>
-    <string name="stats">%1$d of %2$d won · best %3$s</string>
+    <string name="stats">%1$d of %2$d won</string>
+    <string name="stats_best">%1$d of %2$d won · best %3$s</string>
     <string name="dealing">Building a solvable puzzle…</string>
     <string name="tiles_left">%1$d left</string>
     <string name="combo">Combo ×%1$d</string>
@@ -23,7 +24,7 @@
     <string name="shuffle">Shuffle</string>
     <string name="restart">Restart</string>
     <string name="settings">Settings</string>
-    <string name="no_way_out">No way out found from here. Undo a few moves or shuffle.</string>
+    <string name="no_way_out">No way out found from here. Undo a few moves.</string>
     <string name="lost_title">Tray is full</string>
     <string name="lost_text">Four tiles without a match. This puzzle can be solved: take the move back or try it again from the start.</string>
     <string name="won_title">Board cleared</string>
@@ -43,7 +44,7 @@
     <string name="haptics">Vibration</string>
     <string name="shade">Shade blocked tiles</string>
     <string name="rules_title">How to play</string>
-    <string name="rules">Tap a free tile to move it to the tray. A tile is free if nothing lies on it and its left or right side is open. Pairs in the tray disappear. Four tiles without a match end the game. Face-down tiles turn over once they are free. Hold a tile, on the board or in the tray, to see all visible tiles like it: thick frame means free, thin frame means blocked. Undo and hints are unlimited, magnet and shuffle work once per puzzle. Only wins without help set a best time.</string>
+    <string name="rules">Tap a free tile to move it to the tray. A tile is free if nothing lies on it and its left or right side is open. Pairs in the tray disappear. Four tiles without a match end the game. Face-down tiles turn over once they are free. Hold a tile, on the board or in the tray, to see all visible tiles like it: thick frame means free, thin frame means blocked. Undo and hints are unlimited. Every pair adds to the combo; undo, hint, shuffle or tapping a blocked tile breaks it. Combo ×10 earns the magnet, combo ×20 the shuffle, each once per puzzle.</string>
     <string name="privacy_title">Privacy</string>
     <string name="privacy">This app has no internet permission. Scores and settings stay on this device and are excluded from cloud backup.</string>
     <string name="board">Mahjong board</string>
@@ -59,4 +60,5 @@
     <string name="best_streak">Record: %1$d</string>
     <string name="matrix_caption">Puzzles won per day, last %1$d weeks</string>
     <string name="donate_open">Open in wallet</string>
+    <string name="clean_wins">Won without help: %1$d</string>
 </resources>

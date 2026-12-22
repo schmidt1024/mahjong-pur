@@ -11,7 +11,8 @@
     <string name="tier_expert">Experto</string>
     <string name="tier_master">Maestro</string>
     <string name="tier_tiles">%1$d fichas, %2$d capas</string>
-    <string name="stats">%1$d de %2$d ganadas · mejor %3$s</string>
+    <string name="stats">%1$d de %2$d ganadas</string>
+    <string name="stats_best">%1$d de %2$d ganadas · mejor %3$s</string>
     <string name="dealing">Creando un puzle con solución…</string>
     <string name="tiles_left">Quedan %1$d</string>
     <string name="combo">Combo ×%1$d</string>
@@ -22,7 +23,7 @@
     <string name="shuffle">Mezclar</string>
     <string name="restart">Reiniciar</string>
     <string name="settings">Ajustes</string>
-    <string name="no_way_out">No se ha encontrado salida desde aquí. Deshaz algunas jugadas o mezcla.</string>
+    <string name="no_way_out">No se ha encontrado salida desde aquí. Deshaz algunas jugadas.</string>
     <string name="lost_title">La bandeja está llena</string>
     <string name="lost_text">Cuatro fichas sin pareja. Este puzle tiene solución: deshaz la jugada o inténtalo de nuevo desde el principio.</string>
     <string name="won_title">Tablero despejado</string>
@@ -42,7 +43,7 @@
     <string name="haptics">Vibración</string>
     <string name="shade">Oscurecer fichas bloqueadas</string>
     <string name="rules_title">Cómo se juega</string>
-    <string name="rules">Toca una ficha libre para llevarla a la bandeja. Una ficha está libre si no tiene nada encima y su lado izquierdo o derecho está abierto. Las parejas en la bandeja desaparecen. Cuatro fichas sin pareja terminan la partida. Las fichas boca abajo se dan la vuelta cuando quedan libres. Mantén pulsada una ficha, en el tablero o en la bandeja, para ver todas las iguales visibles: marco grueso significa libre, marco fino significa bloqueada. Deshacer y las pistas son ilimitados; el imán y mezclar se usan una vez por puzle. Solo las victorias sin ayuda cuentan para el mejor tiempo.</string>
+    <string name="rules">Toca una ficha libre para llevarla a la bandeja. Una ficha está libre si no tiene nada encima y su lado izquierdo o derecho está abierto. Las parejas en la bandeja desaparecen. Cuatro fichas sin pareja terminan la partida. Las fichas boca abajo se dan la vuelta cuando quedan libres. Mantén pulsada una ficha, en el tablero o en la bandeja, para ver todas las iguales visibles: marco grueso significa libre, marco fino significa bloqueada. Deshacer y las pistas son ilimitados. Cada pareja aumenta el combo; deshacer, pedir una pista, mezclar o tocar una ficha bloqueada lo rompe. Con combo ×10 ganas el imán y con combo ×20 mezclar, una vez por puzle cada uno.</string>
     <string name="privacy_title">Privacidad</string>
     <string name="privacy">Esta aplicación no tiene permiso de internet. Los resultados y ajustes se quedan en este dispositivo y no se incluyen en la copia de seguridad en la nube.</string>
     <string name="board">Tablero de mahjong</string>
@@ -57,4 +58,5 @@
     <string name="best_streak">Récord: %1$d</string>
     <string name="matrix_caption">Puzles ganados por día, últimas %1$d semanas</string>
     <string name="donate_open">Abrir en el monedero</string>
+    <string name="clean_wins">Ganadas sin ayuda: %1$d</string>
 </resources>

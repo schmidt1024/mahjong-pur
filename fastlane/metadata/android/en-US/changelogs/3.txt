@@ -1,0 +1,3 @@
+* Magnet and shuffle are now earned: combo ×10 and combo ×20, with a counter
+* Every win can set a best time, with or without help
+* Statistics count wins without help

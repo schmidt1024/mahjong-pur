@@ -33,6 +33,8 @@ import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Badge
+import androidx.compose.material3.BadgedBox
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -186,7 +188,8 @@ private fun HomeScreen(vm: GameViewModel) {
         for (tier in Tier.entries) {
             val stats = vm.store.stats(tier)
             val detail =
-                if (stats.played > 0) stringResource(R.string.stats, stats.won, stats.played, stats.bestSeconds?.let(::clock) ?: "–")
+                if (stats.bestSeconds != null) stringResource(R.string.stats_best, stats.won, stats.played, clock(stats.bestSeconds))
+                else if (stats.played > 0) stringResource(R.string.stats, stats.won, stats.played)
                 else stringResource(R.string.tier_tiles, tier.tiles, tier.layers)
             Choice(stringResource(tier.label), detail, pips = tier.ordinal + 1) { start(tier, null) }
         }
@@ -270,8 +273,8 @@ private fun GameScreen(vm: GameViewModel, game: Game) {
         Row(Modifier.fillMaxWidth().padding(vertical = 4.dp), Arrangement.SpaceEvenly) {
             Tool(R.drawable.ic_undo, R.string.undo, game.canUndo && status != Status.WON) { vm.undo() }
             Tool(R.drawable.ic_hint, R.string.hint, open && !vm.thinking) { vm.findHint() }
-            Tool(R.drawable.ic_magnet, R.string.magnet, open && game.magnets > 0) { vm.magnet() }
-            Tool(R.drawable.ic_shuffle, R.string.shuffle, open && game.shuffles > 0) { vm.shuffle() }
+            Tool(R.drawable.ic_magnet, R.string.magnet, open && game.magnets > 0, game.magnets, Game.MAGNET_COMBO.takeIf { game.bestCombo < it }) { vm.magnet() }
+            Tool(R.drawable.ic_shuffle, R.string.shuffle, open && game.shuffles > 0, game.shuffles, Game.SHUFFLE_COMBO.takeIf { game.bestCombo < it }) { vm.shuffle() }
         }
     }
 
@@ -310,15 +313,35 @@ private fun GameScreen(vm: GameViewModel, game: Game) {
     }
 }
 
+/** [count] is how many uses are left, null if unlimited. [earnedAt] is the combo that unlocks the tool, null once reached. */
 @Composable
-private fun Tool(@DrawableRes icon: Int, @StringRes label: Int, enabled: Boolean, onClick: () -> Unit) {
+private fun Tool(
+    @DrawableRes icon: Int, @StringRes label: Int, enabled: Boolean,
+    count: Int? = null, earnedAt: Int? = null, onClick: () -> Unit,
+) {
+    val name = stringResource(label)
+    val alpha = if (enabled) 1f else .35f
     Column(
         Modifier.clip(RoundedCornerShape(12.dp)).clickable(enabled, role = Role.Button, onClick = onClick)
-            .padding(horizontal = 10.dp, vertical = 8.dp).alpha(if (enabled) 1f else .35f),
+            .padding(horizontal = 10.dp, vertical = 8.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
-        Icon(painterResource(icon), null, Modifier.size(26.dp), tint = Palette.Brass)
-        Text(stringResource(label), color = Palette.Muted, fontSize = 12.sp)
+        BadgedBox(
+            badge = {
+                if (count != null) {
+                    Badge(containerColor = if (count > 0) Palette.Vermilion else Palette.Lacquer, contentColor = Palette.Ivory) {
+                        Text(String.format(LocalConfiguration.current.locales[0], "%d", count))
+                    }
+                }
+            },
+        ) {
+            Icon(painterResource(icon), name.takeIf { earnedAt != null }, Modifier.size(26.dp).alpha(alpha), tint = Palette.Brass)
+        }
+        // How to earn the tool stays readable; only a tool that is used up or not applicable fades.
+        Text(
+            earnedAt?.let { stringResource(R.string.combo, it) } ?: name,
+            Modifier.alpha(if (earnedAt != null) 1f else alpha), color = Palette.Muted, fontSize = 12.sp,
+        )
     }
 }
 
@@ -351,6 +374,7 @@ private fun StatisticsDialog(vm: GameViewModel, onClose: () -> Unit) {
             Column(Modifier.verticalScroll(rememberScrollState())) {
                 Text(stringResource(R.string.streak, history.streak(today)), color = Palette.Ivory, fontSize = 20.sp)
                 Text(stringResource(R.string.best_streak, history.bestStreak))
+                Text(stringResource(R.string.clean_wins, vm.store.cleanWins))
                 Spacer(Modifier.height(16.dp))
                 WinMatrix(history, today)
                 Spacer(Modifier.height(10.dp))

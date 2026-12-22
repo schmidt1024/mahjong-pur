@@ -11,7 +11,8 @@
     <string name="tier_expert">Expert</string>
     <string name="tier_master">Maître</string>
     <string name="tier_tiles">%1$d tuiles, %2$d niveaux</string>
-    <string name="stats">Victoires : %1$d sur %2$d · record %3$s</string>
+    <string name="stats">Victoires : %1$d sur %2$d</string>
+    <string name="stats_best">Victoires : %1$d sur %2$d · record %3$s</string>
     <string name="dealing">Création d’un puzzle résoluble…</string>
     <string name="tiles_left">Reste %1$d</string>
     <string name="combo">Combo ×%1$d</string>
@@ -22,7 +23,7 @@
     <string name="shuffle">Mélanger</string>
     <string name="restart">Recommencer</string>
     <string name="settings">Réglages</string>
-    <string name="no_way_out">Aucune issue trouvée à partir d’ici. Annulez quelques coups ou mélangez.</string>
+    <string name="no_way_out">Aucune issue trouvée à partir d’ici. Annulez quelques coups.</string>
     <string name="lost_title">Le plateau est plein</string>
     <string name="lost_text">Quatre tuiles sans paire. Ce puzzle a une solution : annulez le coup ou recommencez depuis le début.</string>
     <string name="won_title">Tout est dégagé</string>
@@ -42,7 +43,7 @@
     <string name="haptics">Vibration</string>
     <string name="shade">Assombrir les tuiles bloquées</string>
     <string name="rules_title">Comment jouer</string>
-    <string name="rules">Touchez une tuile libre pour l’envoyer sur le plateau. Une tuile est libre si rien ne la recouvre et si son côté gauche ou droit est dégagé. Les paires sur le plateau disparaissent. Quatre tuiles sans paire mettent fin à la partie. Les tuiles face cachée se retournent dès qu’elles sont libres. Maintenez le doigt sur une tuile, dans le jeu ou sur le plateau, pour voir toutes les tuiles identiques visibles : cadre épais pour libre, cadre fin pour bloquée. Annuler et les indices sont illimités, l’aimant et le mélange servent une fois par puzzle. Seules les victoires sans aide comptent pour le record.</string>
+    <string name="rules">Touchez une tuile libre pour l’envoyer sur le plateau. Une tuile est libre si rien ne la recouvre et si son côté gauche ou droit est dégagé. Les paires sur le plateau disparaissent. Quatre tuiles sans paire mettent fin à la partie. Les tuiles face cachée se retournent dès qu’elles sont libres. Maintenez le doigt sur une tuile, dans le jeu ou sur le plateau, pour voir toutes les tuiles identiques visibles : cadre épais pour libre, cadre fin pour bloquée. Annuler et les indices sont illimités. Chaque paire augmente le combo ; annuler, demander un indice, mélanger ou toucher une tuile bloquée l’interrompt. Combo ×10 donne l’aimant, combo ×20 le mélange, une fois chacun par puzzle.</string>
     <string name="privacy_title">Confidentialité</string>
     <string name="privacy">Cette application n’a pas l’autorisation d’accéder à Internet. Les scores et réglages restent sur cet appareil et sont exclus de la sauvegarde dans le cloud.</string>
     <string name="board">Jeu de mahjong</string>
@@ -57,4 +58,5 @@
     <string name="best_streak">Record : %1$d</string>
     <string name="matrix_caption">Puzzles gagnés par jour, %1$d dernières semaines</string>
     <string name="donate_open">Ouvrir dans le portefeuille</string>
+    <string name="clean_wins">Victoires sans aide : %1$d</string>
 </resources>

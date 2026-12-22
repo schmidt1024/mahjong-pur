@@ -11,7 +11,8 @@
     <string name="tier_expert">Pakar</string>
     <string name="tier_master">Master</string>
     <string name="tier_tiles">%1$d ubin, %2$d lapisan</string>
-    <string name="stats">%1$d dari %2$d menang · terbaik %3$s</string>
+    <string name="stats">%1$d dari %2$d menang</string>
+    <string name="stats_best">%1$d dari %2$d menang · terbaik %3$s</string>
     <string name="dealing">Membuat teka-teki yang bisa diselesaikan…</string>
     <string name="tiles_left">Sisa %1$d</string>
     <string name="combo">Kombo ×%1$d</string>
@@ -22,7 +23,7 @@
     <string name="shuffle">Acak</string>
     <string name="restart">Mulai ulang</string>
     <string name="settings">Setelan</string>
-    <string name="no_way_out">Tidak ditemukan jalan keluar dari sini. Urungkan beberapa langkah atau acak ubin.</string>
+    <string name="no_way_out">Tidak ditemukan jalan keluar dari sini. Urungkan beberapa langkah.</string>
     <string name="lost_title">Baki penuh</string>
     <string name="lost_text">Empat ubin tanpa pasangan. Teka-teki ini bisa diselesaikan: urungkan langkah atau coba lagi dari awal.</string>
     <string name="won_title">Papan bersih</string>
@@ -42,7 +43,7 @@
     <string name="haptics">Getaran</string>
     <string name="shade">Redupkan ubin terhalang</string>
     <string name="rules_title">Cara bermain</string>
-    <string name="rules">Ketuk ubin bebas untuk memindahkannya ke baki. Ubin bebas jika tidak ada yang menindihnya dan sisi kiri atau kanannya terbuka. Pasangan di baki akan hilang. Empat ubin tanpa pasangan mengakhiri permainan. Ubin tertutup akan terbuka begitu bebas. Tahan sebuah ubin, di papan atau di baki, untuk melihat semua ubin serupa yang terlihat: bingkai tebal berarti bebas, bingkai tipis berarti terhalang. Urungkan dan petunjuk tidak terbatas, magnet dan acak hanya sekali per teka-teki. Hanya kemenangan tanpa bantuan yang dihitung sebagai waktu terbaik.</string>
+    <string name="rules">Ketuk ubin bebas untuk memindahkannya ke baki. Ubin bebas jika tidak ada yang menindihnya dan sisi kiri atau kanannya terbuka. Pasangan di baki akan hilang. Empat ubin tanpa pasangan mengakhiri permainan. Ubin tertutup akan terbuka begitu bebas. Tahan sebuah ubin, di papan atau di baki, untuk melihat semua ubin serupa yang terlihat: bingkai tebal berarti bebas, bingkai tipis berarti terhalang. Urungkan dan petunjuk tidak terbatas. Setiap pasangan menambah kombo; urungkan, petunjuk, acak, atau mengetuk ubin yang terhalang akan memutusnya. Kombo ×10 memberi magnet, kombo ×20 memberi acak, masing-masing sekali per teka-teki.</string>
     <string name="privacy_title">Privasi</string>
     <string name="privacy">Aplikasi ini tidak memiliki izin internet. Skor dan setelan tetap di perangkat ini dan tidak disertakan dalam pencadangan cloud.</string>
     <string name="board">Papan mahjong</string>
@@ -57,4 +58,5 @@
     <string name="best_streak">Rekor: %1$d</string>
     <string name="matrix_caption">Teka-teki yang dimenangkan per hari, %1$d minggu terakhir</string>
     <string name="donate_open">Buka di dompet</string>
+    <string name="clean_wins">Menang tanpa bantuan: %1$d</string>
 </resources>

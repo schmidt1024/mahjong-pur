@@ -73,6 +73,8 @@ class GameTest {
             val g = Game.of(Tier.EXPERT, candidate(Tier.EXPERT, seed))
             repeat(rng.nextInt(1, 4)) { g.pick(g.layout.freeTiles(g.removed).random(rng)) }
             if (g.status != Status.PLAYING) continue
+            g.magnets = 1
+            g.shuffles = 1
             g.magnet(rng)
             g.shuffle(rng)
             while (g.status == Status.PLAYING) {
@@ -84,8 +86,51 @@ class GameTest {
         }
     }
 
-    @Test fun `magnet and shuffle work once per puzzle, undo does not refund, restart does`() {
+    /** Follows the solution until the combo is reached. */
+    private fun Game.playTo(combo: Int, d: Deal): Game {
+        for (t in d.solution) if (this.combo < combo) pick(t)
+        assertEquals(combo, this.combo)
+        return this
+    }
+
+    @Test fun `combos earn magnet and shuffle once per puzzle`() {
+        val d = candidate(Tier.HARD, 1)
+        val g = Game.of(Tier.HARD, d)
+        assertTrue(g.magnet().isEmpty())
+        g.playTo(9, d)
+        assertEquals(0, g.magnets)
+        g.playTo(10, d)
+        assertEquals(1 to 0, g.magnets to g.shuffles)
+        val saved = Game.load(g.save())!!
+        assertEquals(10, saved.bestCombo)
+        g.playTo(20, d)
+        assertEquals(1 to 1, g.magnets to g.shuffles)
+        g.restart()
+        assertEquals(0 to 0, g.magnets to g.shuffles)
+        g.playTo(10, d)
+        assertEquals(1, g.magnets)
+        // Breaking the combo and building it again earns nothing new.
+        g.magnet()
+        while (g.undo()) Unit
+        g.playTo(10, d)
+        assertEquals(0, g.magnets)
+    }
+
+    @Test fun `saves from 0_1_1 keep their gifts only when already played`() {
+        fun old(g: Game) = g.save().lines().toMutableList()
+            .also { it[1] = it[1].split(",").take(5).joinToString(",") + ",1,1" }.joinToString("\n")
         val g = Game.of(Tier.HARD, candidate(Tier.HARD, 1))
+        val fresh = Game.load(old(g))!!
+        assertEquals(0 to 0, fresh.magnets to fresh.shuffles)
+        g.pick(g.layout.freeTiles(g.removed)[0])
+        val running = Game.load(old(g))!!
+        assertEquals(1 to 1, running.magnets to running.shuffles)
+    }
+
+    @Test fun `magnet and shuffle work once per puzzle, undo does not refund`() {
+        val g = Game.of(Tier.HARD, candidate(Tier.HARD, 1))
+        g.magnets = 1
+        g.shuffles = 1
         assertEquals(2, g.magnet().size)
         g.undo()
         assertTrue(g.magnet().isEmpty())
@@ -93,13 +138,12 @@ class GameTest {
         val once = g.faces
         g.shuffle()
         assertTrue(once === g.faces)
-        g.restart()
-        assertEquals(2, g.magnet().size)
     }
 
     @Test fun `save and load round trip, garbage is rejected`() {
         val g = Game.of(Tier.MASTER, candidate(Tier.MASTER, 3))
         g.pick(g.layout.freeTiles(g.removed)[0])
+        g.shuffles = 1
         g.shuffle(Random(1))
         g.pick(g.layout.freeTiles(g.removed)[0])
         g.seconds = 77

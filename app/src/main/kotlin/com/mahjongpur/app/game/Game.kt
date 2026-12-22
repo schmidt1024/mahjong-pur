@@ -29,12 +29,14 @@ class Game private constructor(
     private val history = ArrayDeque<Snapshot>()
 
     var seconds = 0
-    /** Undo, hint, magnet and shuffle uses. Zero means a clean win. */
+    /** Undo, hint, magnet and shuffle uses. Zero means a win without help. */
     var aids = 0; private set
     var combo = 0; private set
-    /** Magnet and shuffle can rescue any board, so each puzzle grants only one. Undo does not refund them. */
-    var magnets = 1; private set
-    var shuffles = 1; private set
+    /** Magnet and shuffle can rescue any board, so a combo earns each of them once per puzzle. Undo does not refund them. */
+    var magnets = 0; internal set
+    var shuffles = 0; internal set
+    /** Longest combo in this puzzle; decides what has been earned. */
+    var bestCombo = 0; private set
 
     init { reveal() }
 
@@ -114,8 +116,9 @@ class Game private constructor(
         seconds = 0
         aids = 0
         combo = 0
-        magnets = 1
-        shuffles = 1
+        magnets = 0
+        shuffles = 0
+        bestCombo = 0
         reveal()
     }
 
@@ -131,11 +134,19 @@ class Game private constructor(
         return if (partner != null) {
             tray = tray - partner
             combo++
+            earn()
             PickResult.Matched(tile, partner)
         } else {
             tray = tray + tile
             PickResult.Placed(tile)
         }
+    }
+
+    private fun earn() {
+        if (combo <= bestCombo) return
+        bestCombo = combo
+        if (bestCombo == MAGNET_COMBO) magnets++
+        if (bestCombo == SHUFFLE_COMBO) shuffles++
     }
 
     /** Concealed tiles turn over once they are free, and stay known even after an undo. */
@@ -145,7 +156,7 @@ class Game private constructor(
 
     fun save(): String = buildString {
         appendLine(VERSION)
-        appendLine(listOf(tier.name, daily ?: "-", seconds, aids, combo, magnets, shuffles).joinToString(","))
+        appendLine(listOf(tier.name, daily ?: "-", seconds, aids, combo, magnets, shuffles, bestCombo).joinToString(","))
         appendLine(layout.positions.joinToString(";") { "${it.x},${it.y},${it.z}" })
         appendLine(dealtFaces.joinToString(","))
         appendLine(concealed.joinToString("") { if (it) "1" else "0" })
@@ -165,6 +176,8 @@ class Game private constructor(
 
     companion object {
         private const val VERSION = "1"
+        const val MAGNET_COMBO = 10
+        const val SHUFFLE_COMBO = 20
 
         fun new(tier: Tier, seed: Long, daily: Long? = null): Game {
             val d = Dealer.deal(tier, seed)
@@ -207,6 +220,12 @@ class Game private constructor(
             game.tray = now.tray
             game.faces = now.faces
             game.solution = now.solution
+            // Up to 0.1.1 magnet and shuffle were a gift: a running game keeps them, a fresh one follows the new rule.
+            game.bestCombo = head.getOrNull(7)?.toInt() ?: if (game.canUndo) Int.MAX_VALUE else 0
+            if (head.size < 8 && !game.canUndo) {
+                game.magnets = 0
+                game.shuffles = 0
+            }
             game
         }.getOrNull()
 

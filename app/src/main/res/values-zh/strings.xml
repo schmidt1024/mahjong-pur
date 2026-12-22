@@ -11,7 +11,8 @@
     <string name="tier_expert">专家</string>
     <string name="tier_master">大师</string>
     <string name="tier_tiles">%1$d 张牌，%2$d 层</string>
-    <string name="stats">胜 %1$d / %2$d · 最佳 %3$s</string>
+    <string name="stats">胜 %1$d / %2$d</string>
+    <string name="stats_best">胜 %1$d / %2$d · 最佳 %3$s</string>
     <string name="dealing">正在生成可解的谜题…</string>
     <string name="tiles_left">剩余 %1$d</string>
     <string name="combo">连击 ×%1$d</string>
@@ -22,7 +23,7 @@
     <string name="shuffle">洗牌</string>
     <string name="restart">重新开始</string>
     <string name="settings">设置</string>
-    <string name="no_way_out">从这里没有找到解法。请撤销几步或洗牌。</string>
+    <string name="no_way_out">从这里没有找到解法。请撤销几步。</string>
     <string name="lost_title">牌槽已满</string>
     <string name="lost_text">四张牌都没有配对。这局谜题有解：撤销这一步，或从头再试一次。</string>
     <string name="won_title">全部清除</string>
@@ -42,7 +43,7 @@
     <string name="haptics">振动</string>
     <string name="shade">调暗被挡住的牌</string>
     <string name="rules_title">玩法</string>
-    <string name="rules">点按可用的牌，将它移到牌槽。上方没有其他牌，并且左侧或右侧空着的牌才可用。牌槽中的两张相同的牌会消失。四张牌都没有配对时，游戏结束。背面朝上的牌在可用后会翻开。按住棋盘上或牌槽中的牌，可以看到所有可见的相同牌：粗框表示可用，细框表示被挡住。撤销和提示不限次数，磁铁和洗牌每局只能用一次。只有不使用帮助的胜局才计入最佳时间。</string>
+    <string name="rules">点按可用的牌，将它移到牌槽。上方没有其他牌，并且左侧或右侧空着的牌才可用。牌槽中的两张相同的牌会消失。四张牌都没有配对时，游戏结束。背面朝上的牌在可用后会翻开。按住棋盘上或牌槽中的牌，可以看到所有可见的相同牌：粗框表示可用，细框表示被挡住。撤销和提示不限次数。每消除一对，连击加一；撤销、提示、洗牌或点按被挡住的牌会中断连击。连击 ×10 获得磁铁，连击 ×20 获得洗牌，每局各一次。</string>
     <string name="privacy_title">隐私</string>
     <string name="privacy">此应用没有互联网权限。成绩和设置只保存在本设备上，不会进入云端备份。</string>
     <string name="board">麻将棋盘</string>
@@ -57,4 +58,5 @@
     <string name="best_streak">最高纪录：%1$d</string>
     <string name="matrix_caption">最近 %1$d 周每天获胜局数</string>
     <string name="donate_open">在钱包中打开</string>
+    <string name="clean_wins">无帮助获胜：%1$d</string>
 </resources>

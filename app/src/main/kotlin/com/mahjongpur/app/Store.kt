@@ -60,17 +60,20 @@ class Store(context: Context) {
 
     fun countStart(tier: Tier) = edit { putInt("${tier.name}.played", stats(tier).played + 1) }
 
+    /** Wins without any help, counted since 0.1.2. */
+    val cleanWins: Int get() = prefs.getInt("cleanWins", 0)
+
     fun history() = History(
         prefs.all.filterKeys { it.startsWith("wins.") }.entries.associate { (key, wins) -> key.removePrefix("wins.").toLong() to wins as Int },
     )
 
-    /** Only wins without any help set a best time. */
     fun countWin(tier: Tier, seconds: Int, clean: Boolean, day: Long) {
         val s = stats(tier)
         edit {
             putInt("wins.$day", prefs.getInt("wins.$day", 0) + 1)
+            if (clean) putInt("cleanWins", cleanWins + 1)
             putInt("${tier.name}.won", s.won + 1)
-            if (clean) putInt("${tier.name}.best", minOf(s.bestSeconds ?: Int.MAX_VALUE, seconds.coerceAtLeast(1)))
+            putInt("${tier.name}.best", minOf(s.bestSeconds ?: Int.MAX_VALUE, seconds.coerceAtLeast(1)))
         }
     }
 }

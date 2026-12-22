@@ -11,7 +11,8 @@
     <string name="tier_expert">Especialista</string>
     <string name="tier_master">Mestre</string>
     <string name="tier_tiles">%1$d peças, %2$d camadas</string>
-    <string name="stats">%1$d de %2$d vencidas · melhor %3$s</string>
+    <string name="stats">%1$d de %2$d vencidas</string>
+    <string name="stats_best">%1$d de %2$d vencidas · melhor %3$s</string>
     <string name="dealing">Criando um desafio com solução…</string>
     <string name="tiles_left">Restam %1$d</string>
     <string name="combo">Combo ×%1$d</string>
@@ -22,7 +23,7 @@
     <string name="shuffle">Misturar</string>
     <string name="restart">Reiniciar</string>
     <string name="settings">Configurações</string>
-    <string name="no_way_out">Nenhuma saída encontrada a partir daqui. Desfaça algumas jogadas ou misture.</string>
+    <string name="no_way_out">Nenhuma saída encontrada a partir daqui. Desfaça algumas jogadas.</string>
     <string name="lost_title">A bandeja está cheia</string>
     <string name="lost_text">Quatro peças sem par. Este desafio tem solução: desfaça a jogada ou tente de novo desde o início.</string>
     <string name="won_title">Tabuleiro limpo</string>
@@ -42,7 +43,7 @@
     <string name="haptics">Vibração</string>
     <string name="shade">Escurecer peças bloqueadas</string>
     <string name="rules_title">Como jogar</string>
-    <string name="rules">Toque em uma peça livre para levá-la à bandeja. Uma peça está livre se não há nada sobre ela e se o lado esquerdo ou direito está aberto. Os pares na bandeja desaparecem. Quatro peças sem par encerram o jogo. As peças viradas para baixo se revelam quando ficam livres. Mantenha uma peça pressionada, no tabuleiro ou na bandeja, para ver todas as iguais visíveis: moldura grossa significa livre, moldura fina significa bloqueada. Desfazer e as dicas são ilimitados; o ímã e misturar valem uma vez por desafio. Só vitórias sem ajuda contam para o melhor tempo.</string>
+    <string name="rules">Toque em uma peça livre para levá-la à bandeja. Uma peça está livre se não há nada sobre ela e se o lado esquerdo ou direito está aberto. Os pares na bandeja desaparecem. Quatro peças sem par encerram o jogo. As peças viradas para baixo se revelam quando ficam livres. Mantenha uma peça pressionada, no tabuleiro ou na bandeja, para ver todas as iguais visíveis: moldura grossa significa livre, moldura fina significa bloqueada. Desfazer e as dicas são ilimitados. Cada par aumenta o combo; desfazer, pedir uma dica, misturar ou tocar em uma peça bloqueada o interrompe. Combo ×10 libera o ímã e combo ×20 libera misturar, uma vez cada por desafio.</string>
     <string name="privacy_title">Privacidade</string>
     <string name="privacy">Este app não tem permissão de internet. Resultados e configurações ficam neste dispositivo e não entram no backup na nuvem.</string>
     <string name="board">Tabuleiro de mahjong</string>
@@ -57,4 +58,5 @@
     <string name="best_streak">Recorde: %1$d</string>
     <string name="matrix_caption">Desafios vencidos por dia, últimas %1$d semanas</string>
     <string name="donate_open">Abrir na carteira</string>
+    <string name="clean_wins">Vencidas sem ajuda: %1$d</string>
 </resources>

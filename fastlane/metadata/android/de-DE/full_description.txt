@@ -3,7 +3,7 @@ Mahjong-Solitär mit vier Ablageplätzen und großen, schweren Puzzles. Jedes Pu
 Freie Steine wandern in die Ablage, Paare verschwinden, vier Steine ohne Partner beenden das Spiel. Verdeckte Steine drehen sich um, sobald sie frei sind.
 
 * Vier Stufen von Klassisch bis Meister, dazu ein tägliches Puzzle
-* Rückgängig und Tipps unbegrenzt, Magnet und Mischen einmal pro Puzzle
+* Rückgängig und Tipps unbegrenzt; Combos bringen Magnet und Mischen
 * Statistik mit Siegen pro Tag und aktueller Serie
 * 12 Sprachen
 * Keine Werbung, kein Tracking, keine Internet-Berechtigung

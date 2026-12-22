@@ -11,7 +11,8 @@
     <string name="tier_expert">Experte</string>
     <string name="tier_master">Meister</string>
     <string name="tier_tiles">%1$d Steine, %2$d Ebenen</string>
-    <string name="stats">%1$d von %2$d gewonnen · Bestzeit %3$s</string>
+    <string name="stats">%1$d von %2$d gewonnen</string>
+    <string name="stats_best">%1$d von %2$d gewonnen · Bestzeit %3$s</string>
     <string name="dealing">Lösbares Puzzle wird gebaut…</string>
     <string name="tiles_left">noch %1$d</string>
     <string name="combo">Combo ×%1$d</string>
@@ -22,7 +23,7 @@
     <string name="shuffle">Mischen</string>
     <string name="restart">Neu starten</string>
     <string name="settings">Einstellungen</string>
-    <string name="no_way_out">Von hier kein Ausweg gefunden. Nimm Züge zurück oder mische.</string>
+    <string name="no_way_out">Von hier kein Ausweg gefunden. Nimm ein paar Züge zurück.</string>
     <string name="lost_title">Ablage ist voll</string>
     <string name="lost_text">Vier Steine ohne Partner. Dieses Puzzle ist lösbar: Nimm den Zug zurück oder versuch es noch einmal von vorn.</string>
     <string name="won_title">Feld geräumt</string>
@@ -42,7 +43,7 @@
     <string name="haptics">Vibration</string>
     <string name="shade">Blockierte Steine abdunkeln</string>
     <string name="rules_title">So wird gespielt</string>
-    <string name="rules">Tippe einen freien Stein an, er wandert in die Ablage. Frei ist ein Stein, wenn nichts darauf liegt und links oder rechts offen ist. Paare in der Ablage verschwinden. Vier Steine ohne Partner beenden das Spiel. Verdeckte Steine drehen sich um, sobald sie frei sind. Halte einen Stein gedrückt, auf dem Feld oder in der Ablage, um alle sichtbaren gleichen zu sehen: dicker Rahmen bedeutet frei, dünner blockiert. Rückgängig und Tipps sind unbegrenzt, Magnet und Mischen gehen einmal pro Puzzle. Als Bestzeit zählen nur Siege ohne Hilfe.</string>
+    <string name="rules">Tippe einen freien Stein an, er wandert in die Ablage. Frei ist ein Stein, wenn nichts darauf liegt und links oder rechts offen ist. Paare in der Ablage verschwinden. Vier Steine ohne Partner beenden das Spiel. Verdeckte Steine drehen sich um, sobald sie frei sind. Halte einen Stein gedrückt, auf dem Feld oder in der Ablage, um alle sichtbaren gleichen zu sehen: dicker Rahmen bedeutet frei, dünner blockiert. Rückgängig und Tipps sind unbegrenzt. Jedes Paar erhöht die Combo; Rückgängig, Tipp, Mischen oder Tippen auf einen blockierten Stein beendet sie. Combo ×10 bringt den Magneten, Combo ×20 das Mischen, je einmal pro Puzzle.</string>
     <string name="privacy_title">Privatsphäre</string>
     <string name="privacy">Diese App hat keine Internet-Berechtigung. Spielstände und Einstellungen bleiben auf diesem Gerät und sind vom Cloud-Backup ausgeschlossen.</string>
     <string name="board">Mahjong-Spielfeld</string>
@@ -57,4 +58,5 @@
     <string name="best_streak">Rekord: %1$d</string>
     <string name="matrix_caption">Gewonnene Puzzles pro Tag, letzte %1$d Wochen</string>
     <string name="donate_open">In Wallet öffnen</string>
+    <string name="clean_wins">Ohne Hilfe gewonnen: %1$d</string>
 </resources>
