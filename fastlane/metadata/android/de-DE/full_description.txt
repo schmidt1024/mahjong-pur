@@ -1,0 +1,8 @@
+Mahjong-Solitär mit vier Ablageplätzen und großen, schweren Puzzles. Jedes Puzzle hat eine Lösung.
+
+Freie Steine wandern in die Ablage, Paare verschwinden, vier Steine ohne Partner beenden das Spiel. Verdeckte Steine drehen sich um, sobald sie frei sind.
+
+* Vier Stufen von Klassisch bis Meister, dazu ein tägliches Puzzle
+* Rückgängig und Tipps unbegrenzt, Magnet und Mischen einmal pro Puzzle
+* 12 Sprachen
+* Keine Werbung, kein Tracking, keine Internet-Berechtigung

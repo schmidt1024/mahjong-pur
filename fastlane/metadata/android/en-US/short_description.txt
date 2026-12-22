@@ -1,0 +1,1 @@
+Mahjong solitaire with hard, always solvable puzzles

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Swiss spelling: only what differs from values-de. -->
+<resources>
+    <string name="close">Schliessen</string>
+</resources>

@@ -1,0 +1,40 @@
+# Mahjong Pur
+
+Mahjong solitaire for Android with a four-slot tray and large, hard, always solvable puzzles.
+No ads, no tracking, no internet permission.
+
+## Rules
+
+A tile is free if nothing lies on it and its left or right side is open. Free tiles go to the tray, pairs
+disappear, four singles lose. Face-down tiles turn over once they are free.
+
+## How puzzles are made
+
+`Dealer` plays an empty board to the end and writes the faces down as it goes, so every deal has a solution.
+From 32 candidates it keeps the one whose measured win rate for a quick, non-planning player is closest to the
+tier's target and, on the harder tiers, rarely shows a ready-made pair. `Solver` (beam search) powers hints from any position.
+
+## Build
+
+Needs JDK 17+ (a full JDK, not just a runtime) and the Android SDK.
+
+    ./gradlew :app:testDebugUnitTest :app:assembleDebug
+
+For judging how the game feels on a phone use `:app:assemblePlaytest`: optimised like a release, signed with the
+debug key, installs over the debug app.
+
+Tile artwork is drawn in code (`TileArt.kt`); sounds are synthesised by `tools/make_sounds.py`.
+
+## Donate
+
+The app is free and stays free. If you enjoy it, you can give something with Monero:
+
+    43fWoF9hUBMWj4v4PTDu4ajMHPq5cZsJ769N6XTirjXbTa1sKwcZirtKvJ2xJTTYQa1ZyxaCbXkGna1ox1na7XXX73PCYLK
+
+## License
+
+Copyright (C) 2026 Schmidt
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General
+Public License as published by the Free Software Foundation, either version 3 of the License, or (at your
+option) any later version. See [LICENSE](LICENSE).
