@@ -157,7 +157,7 @@ class GameViewModel(app: Application) : AndroidViewModel(app) {
             Status.LOST -> sounds.lose()
             Status.WON -> {
                 sounds.win()
-                store.countWin(g.tier, g.seconds, clean = g.aids == 0)
+                store.countWin(g.tier, g.seconds, clean = g.aids == 0, day = today())
                 g.daily?.let { store.dailyDone = it }
                 store.saveGame(null)
             }

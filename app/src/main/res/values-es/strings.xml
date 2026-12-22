@@ -52,4 +52,8 @@
     <string name="donate">Esta aplicación es gratuita y lo seguirá siendo. Si te gusta, puedes aportar algo con Monero.</string>
     <string name="donate_copy">Toca para copiar la dirección.</string>
     <string name="donate_copied">Dirección copiada.</string>
+    <string name="statistics">Estadísticas</string>
+    <string name="streak">Días seguidos: %1$d</string>
+    <string name="best_streak">Récord: %1$d</string>
+    <string name="matrix_caption">Puzles ganados por día, últimas %1$d semanas</string>
 </resources>

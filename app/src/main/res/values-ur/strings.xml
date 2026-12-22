@@ -52,4 +52,8 @@
     <string name="donate">یہ ایپ مفت ہے اور مفت ہی رہے گی۔ اگر آپ کو پسند ہے تو آپ Monero کے ذریعے عطیہ دے سکتے ہیں۔</string>
     <string name="donate_copy">پتہ کاپی کرنے کے لیے ٹیپ کریں۔</string>
     <string name="donate_copied">پتہ کاپی ہو گیا۔</string>
+    <string name="statistics">اعداد و شمار</string>
+    <string name="streak">لگاتار دن: %1$d</string>
+    <string name="best_streak">ریکارڈ: %1$d</string>
+    <string name="matrix_caption">روزانہ جیتی گئی پہیلیاں، پچھلے %1$d ہفتے</string>
 </resources>

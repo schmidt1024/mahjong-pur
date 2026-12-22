@@ -4,6 +4,7 @@ import android.content.Context
 import android.content.SharedPreferences
 import com.mahjongpur.app.game.Dealer
 import com.mahjongpur.app.game.Game
+import com.mahjongpur.app.game.History
 import com.mahjongpur.app.game.Tier
 
 data class Stats(val played: Int, val won: Int, val bestSeconds: Int?)
@@ -59,10 +60,15 @@ class Store(context: Context) {
 
     fun countStart(tier: Tier) = edit { putInt("${tier.name}.played", stats(tier).played + 1) }
 
+    fun history() = History(
+        prefs.all.filterKeys { it.startsWith("wins.") }.entries.associate { (key, wins) -> key.removePrefix("wins.").toLong() to wins as Int },
+    )
+
     /** Only wins without any help set a best time. */
-    fun countWin(tier: Tier, seconds: Int, clean: Boolean) {
+    fun countWin(tier: Tier, seconds: Int, clean: Boolean, day: Long) {
         val s = stats(tier)
         edit {
+            putInt("wins.$day", prefs.getInt("wins.$day", 0) + 1)
             putInt("${tier.name}.won", s.won + 1)
             if (clean) putInt("${tier.name}.best", minOf(s.bestSeconds ?: Int.MAX_VALUE, seconds.coerceAtLeast(1)))
         }

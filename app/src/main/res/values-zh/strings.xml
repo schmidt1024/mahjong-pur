@@ -52,4 +52,8 @@
     <string name="donate">此应用免费，并将一直免费。如果你喜欢它，可以用 Monero 捐赠。</string>
     <string name="donate_copy">点按即可复制地址。</string>
     <string name="donate_copied">地址已复制。</string>
+    <string name="statistics">统计</string>
+    <string name="streak">连续天数：%1$d</string>
+    <string name="best_streak">最高纪录：%1$d</string>
+    <string name="matrix_caption">最近 %1$d 周每天获胜局数</string>
 </resources>

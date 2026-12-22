@@ -52,4 +52,8 @@
     <string name="donate">यह ऐप मुफ़्त है और मुफ़्त ही रहेगा। अगर यह आपको पसंद है, तो आप Monero से दान कर सकते हैं।</string>
     <string name="donate_copy">पता कॉपी करने के लिए टैप करें।</string>
     <string name="donate_copied">पता कॉपी हो गया।</string>
+    <string name="statistics">आँकड़े</string>
+    <string name="streak">लगातार दिन: %1$d</string>
+    <string name="best_streak">रिकॉर्ड: %1$d</string>
+    <string name="matrix_caption">हर दिन जीती गई पहेलियाँ, पिछले %1$d हफ़्ते</string>
 </resources>

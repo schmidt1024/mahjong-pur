@@ -54,4 +54,8 @@
     <string name="donate_copy">Tap to copy the address.</string>
     <string name="donate_copied">Address copied.</string>
     <string name="monero_address" translatable="false">43fWoF9hUBMWj4v4PTDu4ajMHPq5cZsJ769N6XTirjXbTa1sKwcZirtKvJ2xJTTYQa1ZyxaCbXkGna1ox1na7XXX73PCYLK</string>
+    <string name="statistics">Statistics</string>
+    <string name="streak">Days in a row: %1$d</string>
+    <string name="best_streak">Record: %1$d</string>
+    <string name="matrix_caption">Puzzles won per day, last %1$d weeks</string>
 </resources>

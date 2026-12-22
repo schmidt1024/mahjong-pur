@@ -11,6 +11,7 @@ import androidx.annotation.RequiresApi
 import androidx.annotation.StringRes
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.Arrangement
@@ -18,12 +19,14 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.toggleable
@@ -53,6 +56,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
@@ -60,6 +64,7 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -68,9 +73,14 @@ import androidx.core.net.toUri
 import com.mahjongpur.app.GameViewModel
 import com.mahjongpur.app.R
 import com.mahjongpur.app.game.Game
+import com.mahjongpur.app.game.History
 import com.mahjongpur.app.game.Status
 import com.mahjongpur.app.game.Tier
 import kotlinx.coroutines.delay
+import java.time.LocalDate
+import java.time.format.TextStyle
+import java.time.temporal.TemporalAdjusters
+import java.time.temporal.WeekFields
 import java.util.Locale
 
 object Palette {
@@ -132,6 +142,7 @@ private fun Dealing() {
 @Composable
 private fun HomeScreen(vm: GameViewModel) {
     var settings by rememberSaveable { mutableStateOf(false) }
+    var statistics by rememberSaveable { mutableStateOf(false) }
     var pending by remember { mutableStateOf<Pair<Tier, Long?>?>(null) }
     val saved = vm.game?.takeIf { it.status != Status.WON }
     val today = vm.today()
@@ -144,6 +155,9 @@ private fun HomeScreen(vm: GameViewModel) {
         Arrangement.spacedBy(10.dp),
     ) {
         Row(Modifier.fillMaxWidth(), Arrangement.End) {
+            IconButton({ statistics = true }) {
+                Icon(painterResource(R.drawable.ic_stats), stringResource(R.string.statistics), tint = Palette.Muted)
+            }
             IconButton({ settings = true }) {
                 Icon(painterResource(R.drawable.ic_settings), stringResource(R.string.settings), tint = Palette.Muted)
             }
@@ -180,6 +194,7 @@ private fun HomeScreen(vm: GameViewModel) {
     }
 
     if (settings) SettingsDialog(vm) { settings = false }
+    if (statistics) StatisticsDialog(vm) { statistics = false }
     pending?.let { (tier, daily) ->
         Ask(R.string.discard_title, R.string.discard_text, R.string.discard, { pending = null; vm.start(tier, daily) }) { pending = null }
     }
@@ -316,6 +331,72 @@ private fun Ask(@StringRes title: Int, @StringRes text: Int, @StringRes yes: Int
         confirmButton = { TextButton(onYes) { Text(stringResource(yes)) } },
         dismissButton = { TextButton(onNo) { Text(stringResource(R.string.cancel)) } },
     )
+}
+
+private const val WEEKS = 16
+private const val TOP_LEVEL = 4
+
+private fun shade(wins: Int): Color =
+    if (wins == 0) Palette.Ink else lerp(Palette.Lacquer, Palette.Brass, .1f + .9f * wins.coerceAtMost(TOP_LEVEL) / TOP_LEVEL)
+
+@Composable
+private fun StatisticsDialog(vm: GameViewModel, onClose: () -> Unit) {
+    val history = remember { vm.store.history() }
+    val today = vm.today()
+    val locale = LocalConfiguration.current.locales[0]
+    AlertDialog(
+        onDismissRequest = onClose,
+        title = { Text(stringResource(R.string.statistics)) },
+        text = {
+            Column(Modifier.verticalScroll(rememberScrollState())) {
+                Text(stringResource(R.string.streak, history.streak(today)), color = Palette.Ivory, fontSize = 20.sp)
+                Text(stringResource(R.string.best_streak, history.bestStreak))
+                Spacer(Modifier.height(16.dp))
+                WinMatrix(history, today)
+                Spacer(Modifier.height(10.dp))
+                Text(stringResource(R.string.matrix_caption, WEEKS), fontSize = 13.sp)
+                Row(
+                    Modifier.padding(top = 6.dp).clearAndSetSemantics { },
+                    Arrangement.spacedBy(4.dp), Alignment.CenterVertically,
+                ) {
+                    Text(String.format(locale, "%d", 0), fontSize = 12.sp)
+                    for (wins in 0..TOP_LEVEL) Box(Modifier.size(12.dp).clip(RoundedCornerShape(2.dp)).background(shade(wins)))
+                    Text(String.format(locale, "%d+", TOP_LEVEL), fontSize = 12.sp)
+                }
+            }
+        },
+        confirmButton = { TextButton(onClose) { Text(stringResource(R.string.close)) } },
+    )
+}
+
+/** One column per week, one row per weekday, the current week last. */
+@Composable
+private fun WinMatrix(history: History, today: Long) {
+    val locale = LocalConfiguration.current.locales[0]
+    val first = LocalDate.ofEpochDay(today)
+        .with(TemporalAdjusters.previousOrSame(WeekFields.of(locale).firstDayOfWeek))
+        .minusWeeks(WEEKS - 1L)
+    // The streak above says it in words; 112 squares would only be noise for a screen reader.
+    Column(Modifier.clearAndSetSemantics { }, Arrangement.spacedBy(2.dp)) {
+        for (weekday in 0L..6L) {
+            Row(horizontalArrangement = Arrangement.spacedBy(2.dp), verticalAlignment = Alignment.CenterVertically) {
+                val start = first.plusDays(weekday)
+                Text(
+                    if (weekday % 2 == 0L) start.dayOfWeek.getDisplayName(TextStyle.NARROW_STANDALONE, locale) else "",
+                    Modifier.width(18.dp), fontSize = 10.sp, lineHeight = 12.sp, maxLines = 1,
+                )
+                for (week in 0L until WEEKS) {
+                    val day = start.plusWeeks(week).toEpochDay()
+                    val shape = RoundedCornerShape(2.dp)
+                    Box(
+                        Modifier.weight(1f).aspectRatio(1f)
+                            .background(if (day > today) Color.Transparent else shade(history.wins(day)), shape)
+                            .border(1.dp, if (day == today) Palette.Ivory else Color.Transparent, shape),
+                    )
+                }
+            }
+        }
+    }
 }
 
 @Composable

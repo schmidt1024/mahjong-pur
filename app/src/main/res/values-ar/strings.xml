@@ -52,4 +52,8 @@
     <string name="donate">هذا التطبيق مجاني وسيبقى كذلك. إذا أعجبك، يمكنك التبرع بعملة Monero.</string>
     <string name="donate_copy">انقر لنسخ العنوان.</string>
     <string name="donate_copied">تم نسخ العنوان.</string>
+    <string name="statistics">الإحصاءات</string>
+    <string name="streak">أيام متتالية: %1$d</string>
+    <string name="best_streak">الرقم القياسي: %1$d</string>
+    <string name="matrix_caption">الألغاز المحلولة يوميًا، عدد الأسابيع: %1$d</string>
 </resources>

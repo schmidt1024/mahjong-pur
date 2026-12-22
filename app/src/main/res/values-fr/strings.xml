@@ -52,4 +52,8 @@
     <string name="donate">Cette application est gratuite et le restera. Si elle vous plaît, vous pouvez donner quelque chose en Monero.</string>
     <string name="donate_copy">Touchez pour copier l’adresse.</string>
     <string name="donate_copied">Adresse copiée.</string>
+    <string name="statistics">Statistiques</string>
+    <string name="streak">Jours d’affilée : %1$d</string>
+    <string name="best_streak">Record : %1$d</string>
+    <string name="matrix_caption">Puzzles gagnés par jour, %1$d dernières semaines</string>
 </resources>

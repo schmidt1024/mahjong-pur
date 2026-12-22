@@ -52,4 +52,8 @@
     <string name="donate">Приложение бесплатное и таким останется. Если оно вам нравится, вы можете сделать пожертвование в Monero.</string>
     <string name="donate_copy">Нажмите, чтобы скопировать адрес.</string>
     <string name="donate_copied">Адрес скопирован.</string>
+    <string name="statistics">Статистика</string>
+    <string name="streak">Дней подряд: %1$d</string>
+    <string name="best_streak">Рекорд: %1$d</string>
+    <string name="matrix_caption">Решено головоломок по дням, недель: %1$d</string>
 </resources>

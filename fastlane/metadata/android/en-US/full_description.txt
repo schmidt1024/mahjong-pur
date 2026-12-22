@@ -4,5 +4,6 @@ Free tiles go to the tray, pairs disappear, four tiles without a match end the g
 
 * Four levels from Classic to Master, plus a daily puzzle
 * Unlimited undo and hints, magnet and shuffle once per puzzle
+* Statistics with wins per day and your current streak
 * 12 languages
 * No ads, no tracking, no internet permission

@@ -52,4 +52,8 @@
     <string name="donate">Aplikasi ini gratis dan akan tetap gratis. Jika Anda menyukainya, Anda bisa berdonasi dengan Monero.</string>
     <string name="donate_copy">Ketuk untuk menyalin alamat.</string>
     <string name="donate_copied">Alamat disalin.</string>
+    <string name="statistics">Statistik</string>
+    <string name="streak">Hari berturut-turut: %1$d</string>
+    <string name="best_streak">Rekor: %1$d</string>
+    <string name="matrix_caption">Teka-teki yang dimenangkan per hari, %1$d minggu terakhir</string>
 </resources>

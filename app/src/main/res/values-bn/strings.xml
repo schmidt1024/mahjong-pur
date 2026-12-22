@@ -52,4 +52,8 @@
     <string name="donate">এই অ্যাপ বিনামূল্যের এবং তাই থাকবে। ভালো লাগলে আপনি Monero দিয়ে দান করতে পারেন।</string>
     <string name="donate_copy">ঠিকানা কপি করতে ট্যাপ করুন।</string>
     <string name="donate_copied">ঠিকানা কপি হয়েছে।</string>
+    <string name="statistics">পরিসংখ্যান</string>
+    <string name="streak">টানা দিন: %1$d</string>
+    <string name="best_streak">রেকর্ড: %1$d</string>
+    <string name="matrix_caption">প্রতিদিন জেতা ধাঁধা, গত %1$d সপ্তাহ</string>
 </resources>

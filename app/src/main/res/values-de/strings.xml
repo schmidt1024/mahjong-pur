@@ -52,4 +52,8 @@
     <string name="donate">Die App ist kostenlos und bleibt es. Wenn sie dir gefällt, kannst du mit Monero etwas geben.</string>
     <string name="donate_copy">Antippen kopiert die Adresse.</string>
     <string name="donate_copied">Adresse kopiert.</string>
+    <string name="statistics">Statistik</string>
+    <string name="streak">Tage in Folge: %1$d</string>
+    <string name="best_streak">Rekord: %1$d</string>
+    <string name="matrix_caption">Gewonnene Puzzles pro Tag, letzte %1$d Wochen</string>
 </resources>

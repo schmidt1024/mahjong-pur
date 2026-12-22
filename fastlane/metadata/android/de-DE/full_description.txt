@@ -4,5 +4,6 @@ Freie Steine wandern in die Ablage, Paare verschwinden, vier Steine ohne Partner
 
 * Vier Stufen von Klassisch bis Meister, dazu ein tägliches Puzzle
 * Rückgängig und Tipps unbegrenzt, Magnet und Mischen einmal pro Puzzle
+* Statistik mit Siegen pro Tag und aktueller Serie
 * 12 Sprachen
 * Keine Werbung, kein Tracking, keine Internet-Berechtigung

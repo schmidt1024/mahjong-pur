@@ -52,4 +52,8 @@
     <string name="donate">Este app é gratuito e vai continuar assim. Se você gosta dele, pode contribuir com Monero.</string>
     <string name="donate_copy">Toque para copiar o endereço.</string>
     <string name="donate_copied">Endereço copiado.</string>
+    <string name="statistics">Estatísticas</string>
+    <string name="streak">Dias seguidos: %1$d</string>
+    <string name="best_streak">Recorde: %1$d</string>
+    <string name="matrix_caption">Desafios vencidos por dia, últimas %1$d semanas</string>
 </resources>
