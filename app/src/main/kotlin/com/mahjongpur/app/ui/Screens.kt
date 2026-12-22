@@ -474,6 +474,12 @@ private fun MoneroAddress() {
         Text(stringResource(if (copied) R.string.donate_copied else R.string.donate_copy), fontSize = 13.sp)
     }
     if (hasWallet) {
-        TextButton({ runCatching { context.startActivity(payment) } }) { Text(stringResource(R.string.donate_open)) }
+        // Not a TextButton: its inner padding would indent the label against the text above.
+        Text(
+            stringResource(R.string.donate_open),
+            Modifier.fillMaxWidth().clickable(role = Role.Button) { runCatching { context.startActivity(payment) } }
+                .padding(vertical = 14.dp),
+            color = Palette.Brass, fontWeight = FontWeight.Medium,
+        )
     }
 }
