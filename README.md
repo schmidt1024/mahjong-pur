@@ -23,6 +23,9 @@ Needs JDK 17+ (a full JDK, not just a runtime) and the Android SDK.
 For judging how the game feels on a phone use `:app:assemblePlaytest`: optimised like a release, signed with the
 debug key, installs over the debug app.
 
+`:app:assembleRelease` signs the APK if `keystore.properties` exists in the project root (`storeFile` as an absolute
+path, `storePassword`, `keyAlias`, `keyPassword`; never commit it). Without that file the APK stays unsigned.
+
 Tile artwork is drawn in code (`TileArt.kt`); sounds are synthesised by `tools/make_sounds.py`.
 
 ## Donate
