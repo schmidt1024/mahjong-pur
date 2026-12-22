@@ -56,4 +56,5 @@
     <string name="streak">Jours d’affilée : %1$d</string>
     <string name="best_streak">Record : %1$d</string>
     <string name="matrix_caption">Puzzles gagnés par jour, %1$d dernières semaines</string>
+    <string name="donate_open">Ouvrir dans le portefeuille</string>
 </resources>

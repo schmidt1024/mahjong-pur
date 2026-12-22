@@ -56,4 +56,5 @@
     <string name="streak">连续天数：%1$d</string>
     <string name="best_streak">最高纪录：%1$d</string>
     <string name="matrix_caption">最近 %1$d 周每天获胜局数</string>
+    <string name="donate_open">在钱包中打开</string>
 </resources>

@@ -456,12 +456,14 @@ private fun Section(@StringRes title: Int, @StringRes text: Int) {
     Text(stringResource(text), fontSize = 14.sp)
 }
 
-/** Copies instead of opening a wallet link, which would do nothing where no wallet is installed. */
+/** Tapping the address copies it. The wallet button only shows where an installed app opens monero: links. */
 @Composable
 private fun MoneroAddress() {
     val context = LocalContext.current
     val address = stringResource(R.string.monero_address)
     var copied by remember { mutableStateOf(false) }
+    val payment = remember(address) { Intent(Intent.ACTION_VIEW, "monero:$address".toUri()) }
+    val hasWallet = remember(payment) { payment.resolveActivity(context.packageManager) != null }
     Column(
         Modifier.fillMaxWidth().clickable(role = Role.Button) {
             context.getSystemService(ClipboardManager::class.java).setPrimaryClip(ClipData.newPlainText("Monero", address))
@@ -470,5 +472,8 @@ private fun MoneroAddress() {
     ) {
         Text(address, color = Palette.Brass, fontSize = 13.sp, fontFamily = FontFamily.Monospace)
         Text(stringResource(if (copied) R.string.donate_copied else R.string.donate_copy), fontSize = 13.sp)
+    }
+    if (hasWallet) {
+        TextButton({ runCatching { context.startActivity(payment) } }) { Text(stringResource(R.string.donate_open)) }
     }
 }

@@ -58,4 +58,5 @@
     <string name="streak">Days in a row: %1$d</string>
     <string name="best_streak">Record: %1$d</string>
     <string name="matrix_caption">Puzzles won per day, last %1$d weeks</string>
+    <string name="donate_open">Open in wallet</string>
 </resources>

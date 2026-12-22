@@ -56,4 +56,5 @@
     <string name="streak">लगातार दिन: %1$d</string>
     <string name="best_streak">रिकॉर्ड: %1$d</string>
     <string name="matrix_caption">हर दिन जीती गई पहेलियाँ, पिछले %1$d हफ़्ते</string>
+    <string name="donate_open">वॉलेट में खोलें</string>
 </resources>

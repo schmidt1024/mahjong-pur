@@ -56,4 +56,5 @@
     <string name="streak">টানা দিন: %1$d</string>
     <string name="best_streak">রেকর্ড: %1$d</string>
     <string name="matrix_caption">প্রতিদিন জেতা ধাঁধা, গত %1$d সপ্তাহ</string>
+    <string name="donate_open">ওয়ালেটে খুলুন</string>
 </resources>

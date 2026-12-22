@@ -56,4 +56,5 @@
     <string name="streak">لگاتار دن: %1$d</string>
     <string name="best_streak">ریکارڈ: %1$d</string>
     <string name="matrix_caption">روزانہ جیتی گئی پہیلیاں، پچھلے %1$d ہفتے</string>
+    <string name="donate_open">والیٹ میں کھولیں</string>
 </resources>

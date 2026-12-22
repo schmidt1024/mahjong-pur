@@ -56,4 +56,5 @@
     <string name="streak">Дней подряд: %1$d</string>
     <string name="best_streak">Рекорд: %1$d</string>
     <string name="matrix_caption">Решено головоломок по дням, недель: %1$d</string>
+    <string name="donate_open">Открыть в кошельке</string>
 </resources>

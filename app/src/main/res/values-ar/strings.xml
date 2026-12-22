@@ -56,4 +56,5 @@
     <string name="streak">أيام متتالية: %1$d</string>
     <string name="best_streak">الرقم القياسي: %1$d</string>
     <string name="matrix_caption">الألغاز المحلولة يوميًا، عدد الأسابيع: %1$d</string>
+    <string name="donate_open">فتح في المحفظة</string>
 </resources>

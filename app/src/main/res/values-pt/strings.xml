@@ -56,4 +56,5 @@
     <string name="streak">Dias seguidos: %1$d</string>
     <string name="best_streak">Recorde: %1$d</string>
     <string name="matrix_caption">Desafios vencidos por dia, últimas %1$d semanas</string>
+    <string name="donate_open">Abrir na carteira</string>
 </resources>

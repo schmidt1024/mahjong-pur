@@ -56,4 +56,5 @@
     <string name="streak">Tage in Folge: %1$d</string>
     <string name="best_streak">Rekord: %1$d</string>
     <string name="matrix_caption">Gewonnene Puzzles pro Tag, letzte %1$d Wochen</string>
+    <string name="donate_open">In Wallet öffnen</string>
 </resources>

@@ -56,4 +56,5 @@
     <string name="streak">Días seguidos: %1$d</string>
     <string name="best_streak">Récord: %1$d</string>
     <string name="matrix_caption">Puzles ganados por día, últimas %1$d semanas</string>
+    <string name="donate_open">Abrir en el monedero</string>
 </resources>

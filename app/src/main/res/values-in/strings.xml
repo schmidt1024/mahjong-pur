@@ -56,4 +56,5 @@
     <string name="streak">Hari berturut-turut: %1$d</string>
     <string name="best_streak">Rekor: %1$d</string>
     <string name="matrix_caption">Teka-teki yang dimenangkan per hari, %1$d minggu terakhir</string>
+    <string name="donate_open">Buka di dompet</string>
 </resources>
