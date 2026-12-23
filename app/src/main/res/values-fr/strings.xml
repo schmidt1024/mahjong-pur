@@ -28,6 +28,8 @@
     <string name="lost_text">Quatre tuiles sans paire. Ce puzzle a une solution : annulez le coup ou recommencez depuis le début.</string>
     <string name="won_title">Tout est dégagé</string>
     <string name="won_text">Temps %1$s</string>
+    <string name="won_record">Nouveau record ! Avant : %1$s</string>
+    <string name="won_behind">À %1$s de votre record</string>
     <string name="won_clean">Sans aucune aide.</string>
     <string name="won_aids">Aides utilisées : %1$d</string>
     <string name="new_game">Nouveau puzzle</string>

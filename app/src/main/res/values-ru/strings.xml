@@ -28,6 +28,8 @@
     <string name="lost_text">Четыре кости без пары. У этой головоломки есть решение: отмените ход или попробуйте с начала.</string>
     <string name="won_title">Поле очищено</string>
     <string name="won_text">Время %1$s</string>
+    <string name="won_record">Новый рекорд! Прежний: %1$s</string>
+    <string name="won_behind">Отставание от рекорда: %1$s</string>
     <string name="won_clean">Без всякой помощи.</string>
     <string name="won_aids">Использовано помощи: %1$d</string>
     <string name="new_game">Новая головоломка</string>

@@ -28,6 +28,8 @@
     <string name="lost_text">Vier Steine ohne Partner. Dieses Puzzle ist lösbar: Nimm den Zug zurück oder versuch es noch einmal von vorn.</string>
     <string name="won_title">Feld geräumt</string>
     <string name="won_text">Zeit %1$s</string>
+    <string name="won_record">Neue Bestzeit! Bisher %1$s</string>
+    <string name="won_behind">%1$s über deiner Bestzeit</string>
     <string name="won_clean">Ganz ohne Hilfe.</string>
     <string name="won_aids">Hilfen benutzt: %1$d</string>
     <string name="new_game">Neues Puzzle</string>

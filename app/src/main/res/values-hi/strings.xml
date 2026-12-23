@@ -28,6 +28,8 @@
     <string name="lost_text">चार टाइलें, कोई जोड़ी नहीं। यह पहेली हल हो सकती है: चाल वापस लें या शुरू से फिर कोशिश करें।</string>
     <string name="won_title">सभी टाइलें हट गईं</string>
     <string name="won_text">समय %1$s</string>
+    <string name="won_record">नया सर्वश्रेष्ठ समय! पहले %1$s</string>
+    <string name="won_behind">सर्वश्रेष्ठ समय से अंतर: %1$s</string>
     <string name="won_clean">बिना किसी मदद के।</string>
     <string name="won_aids">इस्तेमाल की गई मदद: %1$d</string>
     <string name="new_game">नई पहेली</string>

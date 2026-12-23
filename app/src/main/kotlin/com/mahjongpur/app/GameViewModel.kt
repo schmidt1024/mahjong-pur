@@ -50,6 +50,10 @@ class GameViewModel(app: Application) : AndroidViewModel(app) {
     var noWayOut by mutableStateOf(false)
         private set
 
+    /** Best time of this tier before the last win, null if that was the first win. */
+    var previousBest by mutableStateOf<Int?>(null)
+        private set
+
     /** Game is a plain mutable object; reading this makes a composable follow its changes. */
     var revision by mutableIntStateOf(0)
         private set
@@ -157,6 +161,7 @@ class GameViewModel(app: Application) : AndroidViewModel(app) {
             Status.LOST -> sounds.lose()
             Status.WON -> {
                 sounds.win()
+                previousBest = store.stats(g.tier).bestSeconds
                 store.countWin(g.tier, g.seconds, clean = g.aids == 0, day = today())
                 g.daily?.let { store.dailyDone = it }
                 store.saveGame(null)

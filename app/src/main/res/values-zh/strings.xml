@@ -28,6 +28,8 @@
     <string name="lost_text">四张牌都没有配对。这局谜题有解：撤销这一步，或从头再试一次。</string>
     <string name="won_title">全部清除</string>
     <string name="won_text">用时 %1$s</string>
+    <string name="won_record">新的最佳用时！此前 %1$s</string>
+    <string name="won_behind">比最佳用时慢 %1$s</string>
     <string name="won_clean">没有使用任何帮助。</string>
     <string name="won_aids">使用帮助：%1$d 次</string>
     <string name="new_game">新谜题</string>

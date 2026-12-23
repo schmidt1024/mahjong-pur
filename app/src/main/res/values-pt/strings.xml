@@ -28,6 +28,8 @@
     <string name="lost_text">Quatro peças sem par. Este desafio tem solução: desfaça a jogada ou tente de novo desde o início.</string>
     <string name="won_title">Tabuleiro limpo</string>
     <string name="won_text">Tempo %1$s</string>
+    <string name="won_record">Novo melhor tempo! Antes: %1$s</string>
+    <string name="won_behind">A %1$s do seu melhor tempo</string>
     <string name="won_clean">Sem nenhuma ajuda.</string>
     <string name="won_aids">Ajudas usadas: %1$d</string>
     <string name="new_game">Novo desafio</string>

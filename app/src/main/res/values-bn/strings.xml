@@ -28,6 +28,8 @@
     <string name="lost_text">চারটি টাইল, কোনো জোড়া নেই। এই ধাঁধার সমাধান আছে: চালটি ফিরিয়ে নিন বা শুরু থেকে আবার চেষ্টা করুন।</string>
     <string name="won_title">সব টাইল সরানো হয়েছে</string>
     <string name="won_text">সময় %1$s</string>
+    <string name="won_record">নতুন সেরা সময়! আগে ছিল %1$s</string>
+    <string name="won_behind">সেরা সময় থেকে ব্যবধান: %1$s</string>
     <string name="won_clean">কোনো সাহায্য ছাড়াই।</string>
     <string name="won_aids">ব্যবহৃত সাহায্য: %1$d</string>
     <string name="new_game">নতুন ধাঁধা</string>

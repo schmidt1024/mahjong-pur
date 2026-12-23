@@ -28,6 +28,8 @@
     <string name="lost_text">Cuatro fichas sin pareja. Este puzle tiene solución: deshaz la jugada o inténtalo de nuevo desde el principio.</string>
     <string name="won_title">Tablero despejado</string>
     <string name="won_text">Tiempo %1$s</string>
+    <string name="won_record">¡Nuevo mejor tiempo! Antes: %1$s</string>
+    <string name="won_behind">A %1$s de tu mejor tiempo</string>
     <string name="won_clean">Sin ninguna ayuda.</string>
     <string name="won_aids">Ayudas usadas: %1$d</string>
     <string name="new_game">Nuevo puzle</string>

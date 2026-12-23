@@ -28,6 +28,8 @@
     <string name="lost_text">أربعة أحجار بلا تطابق. هذا اللغز قابل للحل: تراجع عن الحركة أو حاول مجددًا من البداية.</string>
     <string name="won_title">أُزيلت كل الأحجار</string>
     <string name="won_text">الوقت %1$s</string>
+    <string name="won_record">أفضل وقت جديد! السابق: %1$s</string>
+    <string name="won_behind">الفارق عن أفضل وقت: %1$s</string>
     <string name="won_clean">بلا أي مساعدة.</string>
     <string name="won_aids">المساعدات المستخدمة: %1$d</string>
     <string name="new_game">لغز جديد</string>

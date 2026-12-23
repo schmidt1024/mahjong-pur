@@ -304,6 +304,13 @@ private fun GameScreen(vm: GameViewModel, game: Game) {
             text = {
                 Column {
                     Text(stringResource(R.string.won_text, clock(game.seconds)), color = Palette.Ivory, fontSize = 20.sp)
+                    vm.previousBest?.let { best ->
+                        if (game.seconds < best) {
+                            Text(stringResource(R.string.won_record, clock(best)), color = Palette.Brass, fontWeight = FontWeight.Bold)
+                        } else {
+                            Text(stringResource(R.string.won_behind, clock(game.seconds - best)))
+                        }
+                    }
                     Text(if (game.aids == 0) stringResource(R.string.won_clean) else stringResource(R.string.won_aids, game.aids))
                 }
             },

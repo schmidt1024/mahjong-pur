@@ -28,6 +28,8 @@
     <string name="lost_text">Empat ubin tanpa pasangan. Teka-teki ini bisa diselesaikan: urungkan langkah atau coba lagi dari awal.</string>
     <string name="won_title">Papan bersih</string>
     <string name="won_text">Waktu %1$s</string>
+    <string name="won_record">Waktu terbaik baru! Sebelumnya %1$s</string>
+    <string name="won_behind">Selisih dari waktu terbaik: %1$s</string>
     <string name="won_clean">Tanpa bantuan sama sekali.</string>
     <string name="won_aids">Bantuan terpakai: %1$d</string>
     <string name="new_game">Teka-teki baru</string>

@@ -28,6 +28,8 @@
     <string name="lost_text">چار ٹائلیں، کوئی جوڑی نہیں۔ یہ پہیلی حل ہو سکتی ہے: چال واپس لیں یا شروع سے دوبارہ کوشش کریں۔</string>
     <string name="won_title">تمام ٹائلیں ہٹ گئیں</string>
     <string name="won_text">وقت %1$s</string>
+    <string name="won_record">نیا بہترین وقت! پہلے %1$s</string>
+    <string name="won_behind">بہترین وقت سے فرق: %1$s</string>
     <string name="won_clean">بغیر کسی مدد کے۔</string>
     <string name="won_aids">استعمال شدہ مدد: %1$d</string>
     <string name="new_game">نئی پہیلی</string>
