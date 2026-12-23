@@ -76,6 +76,13 @@ synthesised by `tools/make_sounds.py`. The tile sounds are cut by `tools/cut_til
 
 ### Releasing
 
+F-Droid rebuilds every release and compares it with the published APK. Leftovers of earlier builds can change the
+bytecode, so build the APK from the committed state and from scratch:
+
+    ./gradlew --no-build-cache --no-configuration-cache clean :app:assembleRelease
+
+Before publishing, compare it with a build from a fresh clone; apart from the signature they must be identical.
+
 After publishing a GitHub release, `tools/update_fdroid_repo.sh` rebuilds the F-Droid repository in `docs/fdroid/repo`
 from the three latest releases; commit the result.
 
