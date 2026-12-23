@@ -14,7 +14,7 @@
       }
     },
     "address": "https://schmidt1024.github.io/mahjong-pur/fdroid/repo",
-    "timestamp": 1798009948000,
+    "timestamp": 1798012038000,
     "categories": {
       "Games": {
         "name": {
@@ -26,13 +26,13 @@
   "packages": {
     "io.github.schmidt1024.mahjongpur": {
       "metadata": {
-        "added": 1798009735000,
+        "added": 1798009736000,
         "categories": [
           "Games"
         ],
         "changelog": "https://github.com/schmidt1024/mahjong-pur/releases",
         "issueTracker": "https://github.com/schmidt1024/mahjong-pur/issues",
-        "lastUpdated": 1798009736000,
+        "lastUpdated": 1798012037000,
         "license": "GPL-3.0-or-later",
         "sourceCode": "https://github.com/schmidt1024/mahjong-pur",
         "webSite": "https://schmidt1024.github.io/mahjong-pur/",
@@ -96,6 +96,42 @@
         "preferredSigner": "def00ff7fce228ce7f835e6c5e58ddf6af1dfb2301c473c74082821d3a15eeea"
       },
       "versions": {
+        "1cc41767e1e99ccb43a78548378f471413a46aa47bda5ed64ce82a9ff97f8cb4": {
+          "added": 1798012037000,
+          "file": {
+            "name": "/mahjong-pur-0.1.4.apk",
+            "sha256": "1cc41767e1e99ccb43a78548378f471413a46aa47bda5ed64ce82a9ff97f8cb4",
+            "size": 1428458
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.1.4",
+            "versionCode": 5,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "def00ff7fce228ce7f835e6c5e58ddf6af1dfb2301c473c74082821d3a15eeea"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "io.github.schmidt1024.mahjongpur.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "whatsNew": {
+            "de-DE": "* Nach einem Sieg siehst du, ob du deine Bestzeit geschlagen hast oder wie weit du davon entfernt warst\n* Die Version steht jetzt am Ende der Einstellungen\n",
+            "en-US": "* After a win you see whether you beat your best time, or how far off it you were\n* The version is now shown at the end of the settings\n"
+          }
+        },
         "728dfb5f011f83c80e7883d228006f1e67d9ad157d75d49477fdd1daaa423ecc": {
           "added": 1798009736000,
           "file": {
@@ -126,10 +162,6 @@
                 "name": "io.github.schmidt1024.mahjongpur.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
               }
             ]
-          },
-          "whatsNew": {
-            "de-DE": "* Steine klingen jetzt wie echte Steine: aufgenommen statt künstlich erzeugt, in mehreren Varianten\n",
-            "en-US": "* Tiles now sound like real tiles, recorded instead of synthesised, with several variants\n"
           }
         },
         "179afb6e41deb6831992f7a5434dcca4ed675c11b8e7749c2169f3f416e45107": {
@@ -148,38 +180,6 @@
             ],
             "versionName": "0.1.2",
             "versionCode": 3,
-            "usesSdk": {
-              "minSdkVersion": 26,
-              "targetSdkVersion": 36
-            },
-            "signer": {
-              "sha256": [
-                "def00ff7fce228ce7f835e6c5e58ddf6af1dfb2301c473c74082821d3a15eeea"
-              ]
-            },
-            "usesPermission": [
-              {
-                "name": "io.github.schmidt1024.mahjongpur.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-              }
-            ]
-          }
-        },
-        "e58b0005f6094c5a7697a531b89e22aea0cf54c4d3c52fe5bbef8bf9218a69e3": {
-          "added": 1798009735000,
-          "file": {
-            "name": "/mahjong-pur-0.1.1.apk",
-            "sha256": "e58b0005f6094c5a7697a531b89e22aea0cf54c4d3c52fe5bbef8bf9218a69e3",
-            "size": 1291174
-          },
-          "manifest": {
-            "nativecode": [
-              "arm64-v8a",
-              "armeabi-v7a",
-              "x86",
-              "x86_64"
-            ],
-            "versionName": "0.1.1",
-            "versionCode": 2,
             "usesSdk": {
               "minSdkVersion": 26,
               "targetSdkVersion": 36
