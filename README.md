@@ -27,6 +27,15 @@ new versions.
 3. Tap **Install**. The first time, Android asks you to allow installs from Obtainium; if you end up back in the list
    afterwards, open the entry and tap **Install** again.
 
+### With updates: F-Droid app
+
+Mahjong Pur is not in the main F-Droid repository. It has its own one, which you add once to the F-Droid app:
+**Settings → Repositories → +**, then paste
+
+    https://schmidt1024.github.io/mahjong-pur/fdroid/repo?fingerprint=1BBC9AFEDE220966E0ED6BD7EFE6E462AB358500896BED69A2392D4BC34FD349
+
+It holds the same APKs as the GitHub releases, so you can switch between both ways without reinstalling.
+
 ### Just the APK
 
 Download it from the [latest release](https://github.com/schmidt1024/mahjong-pur/releases/latest) and open it on the
@@ -64,6 +73,11 @@ path, `storePassword`, `keyAlias`, `keyPassword`; never commit it). Without that
 Tile artwork is drawn in code (`TileArt.kt`); the sounds for a lost and a won game are
 synthesised by `tools/make_sounds.py`. The tile sounds are cut by `tools/cut_tiles.py` from
 [Domino pieces 2](https://freesound.org/people/Macif/sounds/329100/) by Macif (CC0).
+
+### Releasing
+
+After publishing a GitHub release, `tools/update_fdroid_repo.sh` rebuilds the F-Droid repository in `docs/fdroid/repo`
+from the three latest releases; commit the result.
 
 ## Donate
 

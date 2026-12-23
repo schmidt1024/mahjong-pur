@@ -1,0 +1,10 @@
+repo_url: https://schmidt1024.github.io/mahjong-pur/fdroid/repo
+repo_name: Mahjong Pur
+repo_description: Releases of Mahjong Pur, the same APKs as on GitHub.
+repo_icon: icon.png
+archive_older: 0
+repo_keyalias: fdroidrepo
+keydname: CN=Mahjong Pur F-Droid repo
+keystore: {env: FDROID_REPO_KEYSTORE}
+keystorepass: {env: FDROID_REPO_PASS}
+keypass: {env: FDROID_REPO_PASS}

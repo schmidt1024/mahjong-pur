@@ -1,0 +1,12 @@
+Categories:
+  - Games
+License: GPL-3.0-or-later
+WebSite: https://schmidt1024.github.io/mahjong-pur/
+SourceCode: https://github.com/schmidt1024/mahjong-pur
+IssueTracker: https://github.com/schmidt1024/mahjong-pur/issues
+Changelog: https://github.com/schmidt1024/mahjong-pur/releases
+
+AutoName: Mahjong Pur
+
+# Only APKs signed with the release key get into the repo.
+AllowedAPKSigningKeys: def00ff7fce228ce7f835e6c5e58ddf6af1dfb2301c473c74082821d3a15eeea

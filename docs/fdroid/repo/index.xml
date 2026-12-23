@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<fdroid>
+	<repo icon="icon.png" name="Mahjong Pur" pubkey="308204eb308202d3a00302010202081afee98951c0ee1b300d06092a864886f70d01010b050030233121301f060355040313184d61686a6f6e672050757220462d44726f6964207265706f3020170d3236313232333037303835315a180f32303534303531303037303835315a30233121301f060355040313184d61686a6f6e672050757220462d44726f6964207265706f30820222300d06092a864886f70d01010105000382020f003082020a0282020100c1147697f330b0635ccc5ccf5a46d9070cf15f04559b5f243668713298f33156e7c3ae1b4bb09090dcd6955d515dc7f9e7fc84ac2b497d562bbe2afb4aa7b4418d0f2429a3cbfaaaa2176c7afd64c9d7ecaaedbbbc38ad041e5647323c39a717af4b35d3eb682bd62fa81f5bca2c6d48ab5e9e8dee2779640806e835d55b1b958360af14764cedbc80a45cccb9a7e69f232a84df7214e58a61a05f9172ec8b62d560f28b4283d30f8393bd9357f0ce54932d3542c0a2cc69cf16524ce8077d365e545ffd3a4b68613371649554888bdcdf03728f54d306ce6e57d4580c86d3acce28140b99f44657135533f712ab3ab3b379d5c213349be1d564e8a5b83d92963fbb98387a0e9b1422165a1bc42b6c8665a9020ffa81a63efe1b31bb7db7871f36264c73cf18fe50b77be6b9d6d63ad36c49857ec25449e73b2429b57dff2637942e762eb697aa8979288b4f8e6764f3fc229d9ead9a8184cde638e3390b583594f8b564b7d551bbbf20b18660466e17e950026edd12497846e12b3963a1d013c6a91e5c26a51f1eff2a522b7303c680da7421b78a29be6aeff252bed55d8eec2eed493a82fc9d120d88a7f58654ff6bbb2c044b0c7dad25e59549d9ff057577beaf1397ca2fc85a5518e97d86f1f3c50ccbf93e886e355ba2ddc51861fe3bc937ff887d7adba0a7cc531a46c83a4f9d9a7ccb9d17b5ad06dd9f308f85bfff8b0203010001a321301f301d0603551d0e04160414a49619aa4535da6c0fa1534eaea5a5edf6c06416300d06092a864886f70d01010b050003820201006eb6bd02d2e00d43861821493704ebfeb3b74da5a352dd0383870ed873d797fc31336f8e0330b014d0697a8c8f003ee2c2eccdbed1db7d15c8705c803350858845fa95d1e41de61048f71c8e509ea8b082439eb040af5e24d338a9c591a5389b3ccbdb107d1913afda022dedf88230ea1bcecba43c4795f66e5e69831a7b81a5cc2652238637bf683d56e447d1e59bbd13d865ed2ea733a0a398d49e9ba24d6c81a67f0030a2f81d756882969f7833f360f3c947c4961519325d70b02e19480575dce0bef3f135de2246b1601daac9d232c4bdfc11bea82d2459f3011253d40b0af00e12d8241b0b5c58be3dba30d00e51ae212949c5e54d55891e2c6dceac512f2aa815ffe331aa9f8fc62d8e9ee63f252ba17ecb87d124f74ca0c2065a6fb04d864a102e2933b7da824e87a5f6a47d7c6533b6abfc6a1ef332a559823809f61084f5e2444865ccc8471c656d37e22f5ca807e083b7c947983b5742c9cfd2f083c4f5f8bca8f4b6f8c133998c55985fb6ef963af1e479d1b32f3738cef3f9b6d587aaab26453db10c0eef9baec6c5f33756bd276c81ed51072b8218e4d5b0c20660bcc44f95e29d4324bfad14bf6259d564cf6633bfc87c72626dba5e4637408a10811470934d3938c144fd04cd8f43a2769bc6397a506c3b048ca404db54db71e7aff9473568730e2c52718ffa1c06fb33bc3ba888dfc19104a009e3289725" timestamp="1798009824" url="https://schmidt1024.github.io/mahjong-pur/fdroid/repo" version="20002">
+		<description>Releases of Mahjong Pur, the same APKs as on GitHub.</description>
+	</repo>
+	<application id="io.github.schmidt1024.mahjongpur">
+		<id>io.github.schmidt1024.mahjongpur</id>
+		<added>2026-12-23</added>
+		<lastupdated>2026-12-23</lastupdated>
+		<name>Mahjong Pur</name>
+		<summary>Mahjong solitaire with hard, always solvable puzzles</summary>
+		<desc>Mahjong solitaire with a four-slot tray and large, hard puzzles. Every deal has a solution.
+
+Free tiles go to the tray, pairs disappear, four tiles without a match end the game. Face-down tiles turn over once they are free.
+
+* Four levels from Classic to Master, plus a daily puzzle
+* Unlimited undo and hints; combos earn magnet and shuffle
+* Statistics with wins per day and your current streak
+* 12 languages
+* No ads, no tracking, no internet permission
+</desc>
+		<license>GPL-3.0-or-later</license>
+		<categories>Games</categories>
+		<category>Games</category>
+		<web>https://schmidt1024.github.io/mahjong-pur/</web>
+		<source>https://github.com/schmidt1024/mahjong-pur</source>
+		<tracker>https://github.com/schmidt1024/mahjong-pur/issues</tracker>
+		<changelog>https://github.com/schmidt1024/mahjong-pur/releases</changelog>
+		<marketversion>0.1.3</marketversion>
+		<marketvercode>4</marketvercode>
+		<package>
+			<version>0.1.3</version>
+			<versioncode>4</versioncode>
+			<apkname>mahjong-pur-0.1.3.apk</apkname>
+			<hash type="sha256">728dfb5f011f83c80e7883d228006f1e67d9ad157d75d49477fdd1daaa423ecc</hash>
+			<size>1426846</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-23</added>
+			<sig>5e01ae3da6b7c33e30959480dd7b1da4</sig>
+			<permissions>io.github.schmidt1024.mahjongpur.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+		<package>
+			<version>0.1.2</version>
+			<versioncode>3</versioncode>
+			<apkname>mahjong-pur-0.1.2.apk</apkname>
+			<hash type="sha256">179afb6e41deb6831992f7a5434dcca4ed675c11b8e7749c2169f3f416e45107</hash>
+			<size>1293770</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-23</added>
+			<sig>5e01ae3da6b7c33e30959480dd7b1da4</sig>
+			<permissions>io.github.schmidt1024.mahjongpur.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+		<package>
+			<version>0.1.1</version>
+			<versioncode>2</versioncode>
+			<apkname>mahjong-pur-0.1.1.apk</apkname>
+			<hash type="sha256">e58b0005f6094c5a7697a531b89e22aea0cf54c4d3c52fe5bbef8bf9218a69e3</hash>
+			<size>1291174</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-23</added>
+			<sig>5e01ae3da6b7c33e30959480dd7b1da4</sig>
+			<permissions>io.github.schmidt1024.mahjongpur.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+	</application>
+</fdroid>

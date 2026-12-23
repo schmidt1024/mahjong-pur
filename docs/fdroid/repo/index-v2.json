@@ -1,0 +1,202 @@
+{
+  "repo": {
+    "name": {
+      "en-US": "Mahjong Pur"
+    },
+    "description": {
+      "en-US": "Releases of Mahjong Pur, the same APKs as on GitHub."
+    },
+    "icon": {
+      "en-US": {
+        "name": "/icons/icon.png",
+        "sha256": "16d7bda14f2c708143eea47d1d7b109ae8543e9bb8d7b92c225584dc5209b092",
+        "size": 9575
+      }
+    },
+    "address": "https://schmidt1024.github.io/mahjong-pur/fdroid/repo",
+    "timestamp": 1798009824000,
+    "categories": {
+      "Games": {
+        "name": {
+          "en-US": "Games"
+        }
+      }
+    }
+  },
+  "packages": {
+    "io.github.schmidt1024.mahjongpur": {
+      "metadata": {
+        "added": 1798009735000,
+        "categories": [
+          "Games"
+        ],
+        "changelog": "https://github.com/schmidt1024/mahjong-pur/releases",
+        "issueTracker": "https://github.com/schmidt1024/mahjong-pur/issues",
+        "lastUpdated": 1798009736000,
+        "license": "GPL-3.0-or-later",
+        "sourceCode": "https://github.com/schmidt1024/mahjong-pur",
+        "webSite": "https://schmidt1024.github.io/mahjong-pur/",
+        "screenshots": {
+          "phone": {
+            "de-DE": [
+              {
+                "name": "/io.github.schmidt1024.mahjongpur/de-DE/phoneScreenshots/1.png",
+                "sha256": "290892509c28997234e4c893bb484f63ee10f98d7a20f462f7b0af94b4aa4232",
+                "size": 490278
+              },
+              {
+                "name": "/io.github.schmidt1024.mahjongpur/de-DE/phoneScreenshots/2.png",
+                "sha256": "8c015d0b4dd449444e6b3b459527c96a4304aeb706e191f1abcc108eaa0a0ffa",
+                "size": 161316
+              },
+              {
+                "name": "/io.github.schmidt1024.mahjongpur/de-DE/phoneScreenshots/3.png",
+                "sha256": "f5c87f6b502cde3cc7b9bb6387506c58fa1ca711bf394d24630610ef82e689fe",
+                "size": 132489
+              }
+            ],
+            "en-US": [
+              {
+                "name": "/io.github.schmidt1024.mahjongpur/en-US/phoneScreenshots/1.png",
+                "sha256": "75772f40706ef0d6ae560df800abe6d704b28d863f416e95c55df19f1ae26714",
+                "size": 488801
+              },
+              {
+                "name": "/io.github.schmidt1024.mahjongpur/en-US/phoneScreenshots/2.png",
+                "sha256": "d3cb676cf1495d985650bcc4a2df20862049615da93f36d3761dcee9de045eaa",
+                "size": 149767
+              },
+              {
+                "name": "/io.github.schmidt1024.mahjongpur/en-US/phoneScreenshots/3.png",
+                "sha256": "787ba97839551eac700b1e50db56b2f99ea0fca294c431fc811a85b6d77c9388",
+                "size": 134571
+              }
+            ]
+          }
+        },
+        "name": {
+          "de-DE": "Mahjong Pur",
+          "en-US": "Mahjong Pur"
+        },
+        "summary": {
+          "de-DE": "Mahjong-Solitär mit schweren, immer lösbaren Puzzles",
+          "en-US": "Mahjong solitaire with hard, always solvable puzzles"
+        },
+        "description": {
+          "de-DE": "Mahjong-Solitär mit vier Ablageplätzen und großen, schweren Puzzles. Jedes Puzzle hat eine Lösung.\n\nFreie Steine wandern in die Ablage, Paare verschwinden, vier Steine ohne Partner beenden das Spiel. Verdeckte Steine drehen sich um, sobald sie frei sind.\n\n* Vier Stufen von Klassisch bis Meister, dazu ein tägliches Puzzle\n* Rückgängig und Tipps unbegrenzt; Combos bringen Magnet und Mischen\n* Statistik mit Siegen pro Tag und aktueller Serie\n* 12 Sprachen\n* Keine Werbung, kein Tracking, keine Internet-Berechtigung\n",
+          "en-US": "Mahjong solitaire with a four-slot tray and large, hard puzzles. Every deal has a solution.\n\nFree tiles go to the tray, pairs disappear, four tiles without a match end the game. Face-down tiles turn over once they are free.\n\n* Four levels from Classic to Master, plus a daily puzzle\n* Unlimited undo and hints; combos earn magnet and shuffle\n* Statistics with wins per day and your current streak\n* 12 languages\n* No ads, no tracking, no internet permission\n"
+        },
+        "icon": {
+          "en-US": {
+            "name": "/io.github.schmidt1024.mahjongpur/en-US/icon_Ds548xsoHiiB4kQq0u5Rbr19_lMpbx6Zp1sBhNbZudI=.png",
+            "sha256": "0ece78f31b281e2881e2442ad2ee516ebd7dfe53296f1e99a75b0184d6d9b9d2",
+            "size": 9333
+          }
+        },
+        "preferredSigner": "def00ff7fce228ce7f835e6c5e58ddf6af1dfb2301c473c74082821d3a15eeea"
+      },
+      "versions": {
+        "728dfb5f011f83c80e7883d228006f1e67d9ad157d75d49477fdd1daaa423ecc": {
+          "added": 1798009736000,
+          "file": {
+            "name": "/mahjong-pur-0.1.3.apk",
+            "sha256": "728dfb5f011f83c80e7883d228006f1e67d9ad157d75d49477fdd1daaa423ecc",
+            "size": 1426846
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.1.3",
+            "versionCode": 4,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "def00ff7fce228ce7f835e6c5e58ddf6af1dfb2301c473c74082821d3a15eeea"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "io.github.schmidt1024.mahjongpur.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "whatsNew": {
+            "de-DE": "* Steine klingen jetzt wie echte Steine: aufgenommen statt künstlich erzeugt, in mehreren Varianten\n",
+            "en-US": "* Tiles now sound like real tiles, recorded instead of synthesised, with several variants\n"
+          }
+        },
+        "179afb6e41deb6831992f7a5434dcca4ed675c11b8e7749c2169f3f416e45107": {
+          "added": 1798009736000,
+          "file": {
+            "name": "/mahjong-pur-0.1.2.apk",
+            "sha256": "179afb6e41deb6831992f7a5434dcca4ed675c11b8e7749c2169f3f416e45107",
+            "size": 1293770
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.1.2",
+            "versionCode": 3,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "def00ff7fce228ce7f835e6c5e58ddf6af1dfb2301c473c74082821d3a15eeea"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "io.github.schmidt1024.mahjongpur.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
+        "e58b0005f6094c5a7697a531b89e22aea0cf54c4d3c52fe5bbef8bf9218a69e3": {
+          "added": 1798009735000,
+          "file": {
+            "name": "/mahjong-pur-0.1.1.apk",
+            "sha256": "e58b0005f6094c5a7697a531b89e22aea0cf54c4d3c52fe5bbef8bf9218a69e3",
+            "size": 1291174
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.1.1",
+            "versionCode": 2,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "def00ff7fce228ce7f835e6c5e58ddf6af1dfb2301c473c74082821d3a15eeea"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "io.github.schmidt1024.mahjongpur.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
