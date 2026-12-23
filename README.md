@@ -5,6 +5,8 @@
 Mahjong solitaire for Android with a four-slot tray and large, hard, always solvable puzzles.
 No ads, no tracking, no internet permission.
 
+Website with a small puzzle to try: https://schmidt1024.github.io/mahjong-pur/
+
 <p>
   <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" width="240" alt="A game in progress">
   <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.png" width="240" alt="Start screen with levels and daily puzzle">
