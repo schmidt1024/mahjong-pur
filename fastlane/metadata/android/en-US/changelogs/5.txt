@@ -1,0 +1,2 @@
+* After a win you see whether you beat your best time, or how far off it you were
+* The version is now shown at the end of the settings

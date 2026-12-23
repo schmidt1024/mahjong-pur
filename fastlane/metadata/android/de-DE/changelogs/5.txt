@@ -1,0 +1,2 @@
+* Nach einem Sieg siehst du, ob du deine Bestzeit geschlagen hast oder wie weit du davon entfernt warst
+* Die Version steht jetzt am Ende der Einstellungen
