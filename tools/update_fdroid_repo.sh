@@ -23,7 +23,8 @@ cp "$root/fastlane/metadata/android/en-US/images/icon.png" "$work/icon.png"
 
 # The previous index keeps the dates on which versions were added.
 target="$root/docs/fdroid/repo"
-if [ -d "$target" ]; then cp -a "$target/." "$work/repo/"; rm -f "$work"/repo/*.apk; fi
+# Only the index: fdroid drops the app icon when it finds the images of an earlier run.
+if [ -d "$target" ]; then cp -a "$target"/index* "$target"/entry* "$work/repo/"; fi
 
 cd "$root"
 tags=$(gh release list --exclude-drafts --exclude-pre-releases --limit 3 --json tagName --jq '.[].tagName')
@@ -57,6 +58,24 @@ if [ "$found" -ne "$expected" ]; then
   echo "Expected $expected versions in the index, but found $found. Was an APK signed with another key?" >&2
   exit 1
 fi
+
+# Every file the index names has to be there.
+python3 - <<'EOF'
+import json, os, sys
+
+def names(node):
+    if isinstance(node, dict):
+        if str(node.get("name", "")).startswith("/"):
+            yield node["name"]
+        node = list(node.values())
+    if isinstance(node, list):
+        for child in node:
+            yield from names(child)
+
+missing = [n for n in names(json.load(open("repo/index-v2.json"))) if not os.path.isfile("repo" + n)]
+if missing:
+    sys.exit("Missing in the repo: " + ", ".join(missing))
+EOF
 
 rm -rf repo/status  # names local paths
 mkdir -p "$target"
