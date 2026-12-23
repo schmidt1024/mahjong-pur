@@ -439,6 +439,7 @@ private fun SettingsDialog(vm: GameViewModel, onClose: () -> Unit) {
                 Section(R.string.privacy_title, R.string.privacy)
                 Section(R.string.donate_title, R.string.donate)
                 MoneroAddress()
+                Version()
             }
         },
         confirmButton = { TextButton(onClose) { Text(stringResource(R.string.close)) } },
@@ -478,6 +479,13 @@ private fun LanguageRow() {
 private fun Section(@StringRes title: Int, @StringRes text: Int) {
     Text(stringResource(title), Modifier.padding(top = 14.dp), color = Palette.Ivory, fontWeight = FontWeight.SemiBold)
     Text(stringResource(text), fontSize = 14.sp)
+}
+
+@Composable
+private fun Version() {
+    val context = LocalContext.current
+    val version = remember { context.packageManager.getPackageInfo(context.packageName, 0).versionName }
+    Text("${stringResource(R.string.app_name)} $version", Modifier.padding(top = 14.dp), fontSize = 13.sp)
 }
 
 /** Tapping the address copies it. The wallet button only shows where an installed app opens monero: links. */
