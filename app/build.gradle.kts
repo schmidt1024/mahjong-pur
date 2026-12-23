@@ -17,8 +17,9 @@ android {
         applicationId = "io.github.schmidt1024.mahjongpur"
         minSdk = 26
         targetSdk = 36
-        versionCode = 3
-        versionName = "0.1.2"
+        versionCode = 4
+        versionName = "0.1.3"
+        manifestPlaceholders["appLabel"] = "@string/app_name"
     }
 
     if (keystore != null) {
@@ -40,6 +41,7 @@ android {
         debug {
             applicationIdSuffix = ".debug"
             versionNameSuffix = "-debug"
+            manifestPlaceholders["appLabel"] = "Mahjong Debug"
         }
         // Optimised like a release but installable over the debug app: debuggable code runs
         // the puzzle generator many times slower, which would spoil any judgement of feel.
@@ -47,6 +49,7 @@ android {
             initWith(getByName("release"))
             applicationIdSuffix = ".debug"
             versionNameSuffix = "-playtest"
+            manifestPlaceholders["appLabel"] = "Mahjong Test"
             signingConfig = signingConfigs.getByName("debug")
             matchingFallbacks += "release"
         }

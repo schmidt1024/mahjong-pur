@@ -59,7 +59,9 @@ debug key, installs over the debug app.
 `:app:assembleRelease` signs the APK if `keystore.properties` exists in the project root (`storeFile` as an absolute
 path, `storePassword`, `keyAlias`, `keyPassword`; never commit it). Without that file the APK stays unsigned.
 
-Tile artwork is drawn in code (`TileArt.kt`); sounds are synthesised by `tools/make_sounds.py`.
+Tile artwork is drawn in code (`TileArt.kt`); the sounds for a lost and a won game are
+synthesised by `tools/make_sounds.py`. The tile sounds are cut by `tools/cut_tiles.py` from
+[Domino pieces 2](https://freesound.org/people/Macif/sounds/329100/) by Macif (CC0).
 
 ## Donate
 
